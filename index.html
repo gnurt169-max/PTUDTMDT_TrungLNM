@@ -1,0 +1,2118 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lê Nguyễn Minh Trung | Chuyên viên Công nghệ & Thương mại Điện tử</title>
+  
+  <!-- SEO Semantic Meta Tags -->
+  <meta name="description" content="Portfolio chuyên nghiệp của Lê Nguyễn Minh Trung - Cử nhân Khoa học Máy tính (HCMUT), Học viên TMĐT (UEH), Kỹ thuật viên Pro tại FPT Telecom. Điểm giao thoa giữa tư duy kỹ thuật vững vàng và giải pháp kinh doanh số hiện đại.">
+  <meta name="keywords" content="Lê Nguyễn Minh Trung, Portfolio, Thương mại Điện tử, Khoa học Máy tính, HCMUT, UEH, FPT Telecom, Technology Specialist, E-Commerce Specialist, Frontend, Chuyển đổi số">
+  <meta name="author" content="Lê Nguyễn Minh Trung">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lê Nguyễn Minh Trung | Chuyên viên Công nghệ & Thương mại Điện tử">
+  <meta property="og:description" content="Điểm giao thoa giữa tư duy hạ tầng kỹ thuật vững chắc Bách Khoa - FPT và giải pháp kinh doanh số UEH.">
+  <meta property="og:locale" content="vi_VN">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23D97706'/><text x='50%' y='55%' font-family='sans-serif' font-weight='bold' font-size='46' fill='white' dominant-baseline='middle' text-anchor='middle'>MT</text></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706', // Primary Warm Amber / Copper
+              700: '#b45309',
+              800: '#92400e',
+              900: '#78350f',
+            },
+            surface: {
+              light: '#FAFAF8',
+              cardLight: '#FFFFFF',
+              dark: '#0C0A09',
+              cardDark: '#181615',
+              borderDark: '#292524',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Canvas-Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Structured Data JSON-LD (Schema.org Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lê Nguyễn Minh Trung",
+    "birthDate": "2001-09-16",
+    "jobTitle": "Technology & E-Commerce Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "FPT Telecom"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Trường Đại học Bách Khoa TP.HCM (HCMUT)",
+        "department": "Khoa Khoa học và Kỹ thuật Máy tính"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Trường Đại học Kinh tế TP.HCM (UEH)",
+        "department": "Khoa Thương mại Điện tử"
+      }
+    ],
+    "description": "Chuyên viên Công nghệ & Thương mại Điện tử kết hợp tư duy hạ tầng kỹ thuật máy tính Bách Khoa, kinh nghiệm thực địa FPT Telecom và giải pháp kinh doanh số UEH."
+  }
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #d6d3d1;
+      border-radius: 9999px;
+    }
+    .dark ::-webkit-scrollbar-thumb {
+      background: #44403c;
+    }
+
+    /* Glassmorphism Classes */
+    .glass-card {
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-pill {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .dark .glass-pill {
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Gradient Typography */
+    .text-gradient {
+      background: linear-gradient(135deg, #d97706 0%, #ea580c 50%, #4f46e5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .dark .text-gradient {
+      background: linear-gradient(135deg, #fbbf24 0%, #f97316 50%, #818cf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Scroll Triggered Animations */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .scroll-reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Interactive 3D Tech Tilt / Card Hover Lift */
+    .tech-card {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .tech-card:hover {
+      box-shadow: 0 20px 35px -10px rgba(217, 119, 6, 0.15), 0 10px 15px -5px rgba(0, 0, 0, 0.04);
+    }
+    .dark .tech-card:hover {
+      box-shadow: 0 20px 35px -10px rgba(245, 158, 11, 0.12), 0 10px 15px -5px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Ambient Cursor Spotlight Glow */
+    #ambient-glow {
+      pointer-events: none;
+      position: fixed;
+      width: 550px;
+      height: 550px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.08) 0%, rgba(99, 102, 241, 0.05) 45%, transparent 70%);
+      transform: translate(-50%, -50%);
+      filter: blur(40px);
+      z-index: 15;
+      transition: opacity 0.4s ease;
+      will-change: left, top;
+    }
+    .dark #ambient-glow {
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.12) 0%, rgba(99, 102, 241, 0.08) 50%, transparent 75%);
+    }
+
+    /* Typing Caret Animation */
+    .typing-caret {
+      display: inline-block;
+      width: 2px;
+      height: 1.15em;
+      background-color: #d97706;
+      margin-left: 3px;
+      vertical-align: middle;
+      animation: blinkCaret 0.8s infinite;
+    }
+    .dark .typing-caret {
+      background-color: #fbbf24;
+    }
+    @keyframes blinkCaret {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Sparkle Star Burst Animation */
+    .sparkle-burst {
+      position: fixed;
+      pointer-events: none;
+      z-index: 60;
+      animation: sparkleFly 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes sparkleFly {
+      0% {
+        transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.15) rotate(var(--rot));
+        opacity: 0;
+      }
+    }
+
+    /* Ripple Click Wave on Buttons */
+    .ripple-wave {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.35);
+      transform: scale(0);
+      animation: rippleAnim 0.6s linear;
+      pointer-events: none;
+    }
+    @keyframes rippleAnim {
+      to {
+        transform: scale(4);
+        opacity: 0;
+      }
+    }
+
+    /* 20/11 Celebration Falling Bubbles */
+    .bubble-item {
+      position: absolute;
+      will-change: transform, opacity;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      filter: drop-shadow(0 4px 12px rgba(217, 119, 6, 0.22));
+      transition: transform 0.15s ease-out;
+      pointer-events: auto !important;
+    }
+    .bubble-item:hover {
+      transform: scale(1.18) !important;
+      filter: drop-shadow(0 8px 18px rgba(244, 63, 94, 0.45));
+    }
+
+    /* Soundwave Visualizer Bars */
+    .sound-bar {
+      width: 3px;
+      height: 14px;
+      background-color: currentColor;
+      border-radius: 9999px;
+      animation: soundwave 0.8s ease-in-out infinite alternate;
+    }
+    .sound-bar:nth-child(1) { animation-delay: 0.1s; height: 7px; }
+    .sound-bar:nth-child(2) { animation-delay: 0.35s; height: 16px; }
+    .sound-bar:nth-child(3) { animation-delay: 0.2s; height: 11px; }
+    .sound-bar:nth-child(4) { animation-delay: 0.45s; height: 14px; }
+    
+    @keyframes soundwave {
+      0% { transform: scaleY(0.25); }
+      100% { transform: scaleY(1.15); }
+    }
+
+    /* Wish Toast Popup Entrance */
+    @keyframes floatWish {
+      0% { opacity: 0; transform: translate(-50%, -24px) scale(0.92); }
+      12% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+      88% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -18px) scale(0.95); }
+    }
+    .wish-toast-enter {
+      animation: floatWish 6.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-surface-light text-stone-800 dark:bg-surface-dark dark:text-stone-200 antialiased selection:bg-brand-500 selection:text-white transition-colors duration-300">
+
+  <!-- Ambient Cursor Spotlight Follower -->
+  <div id="ambient-glow" class="hidden md:block" aria-hidden="true"></div>
+
+  <!-- ==================== SCROLL PROGRESS BAR ==================== -->
+  <div id="scroll-progress-bar" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-amber-500 via-rose-500 to-indigo-600 z-[100] transition-all duration-150 ease-out" style="width: 0%;"></div>
+
+  <!-- Background Ambient Audio -->
+  <audio id="bg-audio" loop preload="none">
+    <source src="https://assets.mixkit.co/music/preview/mixkit-serene-view-443.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ==================== 20/11 INTERACTIVE FALLING BUBBLES CONTAINER ==================== -->
+  <div id="teacher-day-container" class="fixed inset-0 pointer-events-none z-30 overflow-hidden" aria-hidden="true"></div>
+
+  <!-- Floating 20/11 Wish Toast Container (Pop-up on burst) -->
+  <div id="teacher-day-toast-container" class="fixed top-24 left-1/2 -translate-x-1/2 z-50 pointer-events-auto flex flex-col items-center gap-3 w-full max-w-lg px-4" aria-live="polite"></div>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 w-full glass-card bg-surface-light/85 dark:bg-surface-dark/85 border-b border-stone-200/80 dark:border-surface-borderDark transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo / Identity -->
+      <a href="#hero" class="group flex items-center gap-3.5 focus:outline-none" aria-label="Trang chủ Lê Nguyễn Minh Trung">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-600 via-amber-600 to-indigo-600 flex items-center justify-center text-white font-bold font-display text-lg shadow-md shadow-brand-600/20 group-hover:scale-105 transition-transform">
+          MT
+        </div>
+        <div>
+          <span class="block text-base font-bold font-display tracking-tight text-stone-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+            Lê Nguyễn Minh Trung
+          </span>
+          <span class="block text-xs font-medium text-stone-500 dark:text-stone-400 tracking-wide uppercase">
+            Technology & E-Commerce
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+        <a href="#about" class="nav-link px-3.5 py-2 text-sm font-medium rounded-lg text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/60 transition">
+          Về tôi
+        </a>
+        <a href="#timeline" class="nav-link px-3.5 py-2 text-sm font-medium rounded-lg text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/60 transition">
+          Học vấn & Kinh nghiệm
+        </a>
+        <a href="#skills" class="nav-link px-3.5 py-2 text-sm font-medium rounded-lg text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/60 transition">
+          Kỹ năng cốt lõi
+        </a>
+        <a href="#philosophy" class="nav-link px-3.5 py-2 text-sm font-medium rounded-lg text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/60 transition">
+          Định hướng TMĐT
+        </a>
+        <a href="#contact" class="nav-link px-3.5 py-2 text-sm font-medium rounded-lg text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/60 transition">
+          Liên hệ
+        </a>
+      </nav>
+
+      <!-- Right Action Items: Dark Mode & Contact Button -->
+      <div class="flex items-center gap-3">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" type="button" aria-label="Chuyển chế độ sáng/tối" class="p-2.5 rounded-xl border border-stone-200 dark:border-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800/80 transition focus:outline-none">
+          <i data-lucide="moon" class="w-5 h-5 hidden dark:block text-amber-400"></i>
+          <i data-lucide="sun" class="w-5 h-5 block dark:hidden text-stone-700"></i>
+        </button>
+
+        <!-- Quick Contact CTA -->
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 text-xs lg:text-sm font-semibold rounded-xl bg-stone-900 hover:bg-brand-600 text-white dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-brand-500 dark:hover:text-white transition duration-200 shadow-sm">
+          <span>Kết nối ngay</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Mở thực đơn di động" class="md:hidden p-2.5 rounded-xl border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800 transition">
+          <i data-lucide="menu" id="menu-icon" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 space-y-2 border-t border-stone-200 dark:border-stone-800 bg-surface-light dark:bg-surface-dark transition-all">
+      <a href="#about" class="mobile-nav-item block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800">Về tôi</a>
+      <a href="#timeline" class="mobile-nav-item block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800">Học vấn & Kinh nghiệm</a>
+      <a href="#skills" class="mobile-nav-item block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800">Kỹ năng cốt lõi</a>
+      <a href="#philosophy" class="mobile-nav-item block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800">Định hướng TMĐT</a>
+      <a href="#contact" class="mobile-nav-item block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800">Liên hệ</a>
+      <div class="pt-2">
+        <a href="#contact" class="w-full inline-flex justify-center items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 text-white font-medium text-sm">
+          <span>Tải thông tin / Kết nối</span>
+          <i data-lucide="mail" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32">
+      <!-- Background Ambient Glows -->
+      <div class="absolute -top-32 -left-32 w-96 h-96 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute top-1/3 -right-32 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Left Column: Copywriting & Value Proposition -->
+          <div class="lg:col-span-7 space-y-6 scroll-reveal">
+            
+            <!-- Dynamic Role Typewriter Badge -->
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-stone-100/90 dark:bg-stone-800/90 border border-stone-200/80 dark:border-stone-700/80 text-xs font-semibold text-stone-700 dark:text-stone-300 backdrop-blur-md shadow-sm">
+              <span class="flex h-2.5 w-2.5 relative shrink-0">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              </span>
+              <span class="text-stone-500 dark:text-stone-400 font-mono">Định vị:</span>
+              <span id="typewriter-text" class="text-brand-700 dark:text-brand-300 font-bold min-w-[190px]">Technology & E-Commerce Specialist</span><span class="typing-caret"></span>
+            </div>
+
+            <!-- Primary Headline -->
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight font-display text-stone-900 dark:text-white leading-[1.2]">
+              Giao thoa giữa <span class="text-gradient">Tư duy Kỹ thuật Bách Khoa</span> và <span class="underline decoration-brand-500/50 decoration-wavy underline-offset-8">Tầm nhìn Thương mại Điện tử UEH</span>
+            </h1>
+
+            <!-- Professional Subheading / Value Statement -->
+            <p class="text-base sm:text-lg text-stone-600 dark:text-stone-300 font-normal leading-relaxed max-w-2xl">
+              Tôi là <strong class="text-stone-900 dark:text-white font-semibold">Lê Nguyễn Minh Trung</strong> — Chuyên viên Công nghệ & Thương mại Điện tử. Kiến tạo các giải pháp số dựa trên xương sống kỹ thuật máy tính vững vàng, kết hợp sự nhạy bén trong phân tích thị trường và trải nghiệm đa kênh, hướng đến hiệu quả vận hành và tỷ lệ chuyển đổi kinh doanh thực tế.
+            </p>
+
+            <!-- Key Metric Highlights with Animated Stat Counters -->
+            <div class="grid grid-cols-3 gap-3 pt-2 max-w-lg">
+              <div class="p-3.5 rounded-2xl bg-white dark:bg-surface-cardDark border border-stone-200/90 dark:border-surface-borderDark shadow-sm tech-card">
+                <div class="text-xl sm:text-2xl font-bold font-display text-brand-600 dark:text-brand-400 stat-counter" data-target="4" data-suffix="+">4+</div>
+                <div class="text-[11px] sm:text-xs text-stone-500 dark:text-stone-400 font-medium leading-tight mt-0.5">Năm nền tảng CS tại HCMUT</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white dark:bg-surface-cardDark border border-stone-200/90 dark:border-surface-borderDark shadow-sm tech-card">
+                <div class="text-xl sm:text-2xl font-bold font-display text-indigo-600 dark:text-indigo-400 stat-counter" data-target="100" data-suffix="%">100%</div>
+                <div class="text-[11px] sm:text-xs text-stone-500 dark:text-stone-400 font-medium leading-tight mt-0.5">Tư duy TMĐT & Tối ưu CRO</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white dark:bg-surface-cardDark border border-stone-200/90 dark:border-surface-borderDark shadow-sm tech-card">
+                <div class="text-xl sm:text-2xl font-bold font-display text-emerald-600 dark:text-emerald-400 stat-counter" data-target="99.9" data-suffix="%" data-decimals="1">99.9%</div>
+                <div class="text-[11px] sm:text-xs text-stone-500 dark:text-stone-400 font-medium leading-tight mt-0.5">Độ sẵn sàng dịch vụ Pro FPT</div>
+              </div>
+            </div>
+
+            <!-- Call to Actions -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-4">
+              <a href="#philosophy" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-lg shadow-brand-600/25 transition-all transform hover:-translate-y-0.5">
+                <i data-lucide="compass" class="w-4 h-4"></i>
+                <span>Xem định hướng đề án TMĐT</span>
+              </a>
+              <button type="button" id="open-cv-modal-btn" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-brand-700 dark:text-brand-300 border border-brand-500/30 font-semibold text-sm transition-all transform hover:-translate-y-0.5">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span>Xem tóm tắt CV</span>
+              </button>
+              <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white dark:bg-surface-cardDark hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-300 dark:border-stone-700 font-semibold text-sm transition-all transform hover:-translate-y-0.5 shadow-sm">
+                <i data-lucide="send" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                <span>Liên hệ</span>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Personal Identity Card with Dynamic Ambient Halo -->
+          <div class="lg:col-span-5 flex justify-center scroll-reveal">
+            <div class="relative w-full max-w-md group">
+              
+              <!-- Subtle decorative glowing halo -->
+              <div class="absolute -inset-1.5 bg-gradient-to-tr from-amber-500 via-rose-500 to-indigo-600 rounded-[32px] opacity-25 group-hover:opacity-45 blur-lg transition duration-500"></div>
+
+              <!-- Main Card with Glassmorphism -->
+              <div class="relative rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 p-6 sm:p-8 shadow-2xl tech-card">
+                
+                <!-- Avatar Header -->
+                <div class="flex items-center gap-4 pb-6 border-b border-stone-100 dark:border-stone-800">
+                  <div class="w-20 h-20 rounded-2xl bg-gradient-to-tr from-amber-600 via-brand-600 to-indigo-600 flex items-center justify-center text-white text-3xl font-display font-bold shadow-lg shadow-brand-600/30 shrink-0">
+                    TRUNG
+                  </div>
+                  <div>
+                    <h2 class="text-xl font-bold font-display text-stone-900 dark:text-white">Lê Nguyễn Minh Trung</h2>
+                    <p class="text-xs font-semibold text-brand-600 dark:text-brand-400 mt-0.5">Technology & E-Commerce Specialist</p>
+                    <p class="text-xs text-stone-500 dark:text-stone-400">Ngày sinh: 16/09/2001 (2001)</p>
+                  </div>
+                </div>
+
+                <!-- Academic & Professional Bullet Points -->
+                <div class="py-5 space-y-3.5 text-xs sm:text-sm">
+                  <div class="flex items-start gap-3">
+                    <div class="w-7 h-7 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                      <span class="font-semibold text-stone-900 dark:text-white">HCMUT (2019 – 2023):</span>
+                      <p class="text-stone-600 dark:text-stone-400 text-xs">Cử nhân Khoa học Máy tính. Tư duy hệ thống & thuật toán bài bản.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3">
+                    <div class="w-7 h-7 rounded-lg bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                      <span class="font-semibold text-stone-900 dark:text-white">UEH (2024 – Hiện tại):</span>
+                      <p class="text-stone-600 dark:text-stone-400 text-xs">Thương mại Điện tử. Tối ưu phễu chuyển đổi, hạ tầng số & trải nghiệm đa kênh.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3">
+                    <div class="w-7 h-7 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="wifi" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                      <span class="font-semibold text-stone-900 dark:text-white">FPT Telecom (10/09/2024 – Nay):</span>
+                      <p class="text-stone-600 dark:text-stone-400 text-xs">Kỹ thuật viên Pro. Hạ tầng mạng cao cấp & dịch vụ chuẩn mực.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Footer of the Card -->
+                <div class="pt-4 border-t border-stone-100 dark:border-stone-800 flex items-center justify-between text-xs text-stone-500 dark:text-stone-400">
+                  <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-stone-400"></i>
+                    <span>TP. Hồ Chí Minh, Việt Nam</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 font-medium text-brand-600 dark:text-brand-400">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                    <span>Hồ sơ đã xác thực</span>
+                  </span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="py-20 bg-stone-50/70 dark:bg-stone-900/30 border-y border-stone-200/70 dark:border-surface-borderDark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="max-w-3xl mb-12 scroll-reveal">
+          <div class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-700 dark:text-brand-400 uppercase">
+            <span class="w-8 h-[2px] bg-brand-600"></span>
+            <span>Câu chuyện bản thân</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-bold font-display tracking-tight text-stone-900 dark:text-white mt-2">
+            Hành trình chuyển tiếp: Từ Kỹ sư phần mềm đến Chuyên viên Thương mại Điện tử
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Narrative Content -->
+          <div class="lg:col-span-7 space-y-5 text-stone-600 dark:text-stone-300 leading-relaxed text-sm sm:text-base scroll-reveal">
+            <p>
+              Xuất phát điểm từ khoa <strong>Khoa học và Kỹ thuật Máy tính tại Trường Đại học Bách Khoa TP.HCM (HCMUT)</strong>, tôi được trui rèn kỷ luật tư duy logic chặt chẽ, hiểu sâu sắc về kiến trúc hệ thống, mạng máy tính, cơ sở dữ liệu và khả năng tối ưu hóa hiệu năng phần mềm.
+            </p>
+            <p>
+              Tuy nhiên, trong kỷ nguyên kinh tế số, công nghệ chỉ thực sự phát huy tối đa giá trị khi được đặt đúng vào một bài toán kinh doanh cụ thể. Đó chính là lý do tôi quyết định bước tiếp vào hành trình đào tạo chuyên sâu về <strong>Thương mại Điện tử tại Đại học Kinh tế TP.HCM (UEH)</strong>. Tại đây, tôi tiếp cận công nghệ dưới lăng kính thị trường: phân tích hành vi người tiêu dùng trực tuyến, kiến trúc trải nghiệm mua sắm mượt mà (Seamless UX), và tối ưu hóa luồng chuyển đổi (CRO).
+            </p>
+            <p>
+              Song song đó, cương vị <strong>Kỹ thuật viên Pro tại FPT Telecom</strong> mang lại cho tôi những kinh nghiệm thực địa vô giá: từ áp lực xử lý hạ tầng viễn thông khắt khe đến kỹ năng lắng nghe, thấu hiểu và giải quyết tức thì các nút thắt của khách hàng.
+            </p>
+
+            <!-- Quotes / Philosophy block -->
+            <blockquote class="p-4 sm:p-5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border-l-4 border-brand-600 shadow-sm text-stone-800 dark:text-stone-200 italic font-medium">
+              "Lấy công nghệ làm bộ khung xương sống kiên cố, lấy tư duy kinh doanh và trải nghiệm khách hàng làm kim chỉ nam để kiến tạo nên những giải pháp số bền vững."
+            </blockquote>
+          </div>
+
+          <!-- Feature Cards / Three Pillars of Strength -->
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 scroll-reveal">
+            
+            <div class="p-5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200 dark:border-stone-800 shadow-sm tech-card">
+              <div class="flex items-center gap-3.5 mb-2.5">
+                <div class="p-2.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400">
+                  <i data-lucide="cpu" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-bold text-stone-900 dark:text-white font-display text-base">Xương sống Kỹ thuật vững vàng</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400">
+                Hiểu rõ mã nguồn, hạ tầng máy chủ và bảo mật giúp tôi xây dựng các nền tảng thương mại điện tử có tính sẵn sàng cao, chịu tải ổn định trong các dịp siêu sale.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200 dark:border-stone-800 shadow-sm tech-card">
+              <div class="flex items-center gap-3.5 mb-2.5">
+                <div class="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
+                  <i data-lucide="trending-up" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-bold text-stone-900 dark:text-white font-display text-base">Tư duy Định lượng Doanh thu</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400">
+                Không chỉ dừng lại ở code đẹp, mỗi tính năng và giao diện đều được tính toán kỹ lưỡng dựa trên phễu chuyển đổi, giảm thiểu giỏ hàng bị bỏ rơi và gia tăng giá trị đơn hàng (AOV).
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200 dark:border-stone-800 shadow-sm tech-card">
+              <div class="flex items-center gap-3.5 mb-2.5">
+                <div class="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-bold text-stone-900 dark:text-white font-display text-base">Tác phong Chuyên nghiệp "Pro"</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400">
+                Rèn luyện khả năng phản ứng nhanh trước sự cố, giao tiếp chuẩn mực và tận tâm đồng hành cùng người dùng trong từng điểm chạm dịch vụ.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & EXPERIENCE (TIMELINE) ==================== -->
+    <section id="timeline" class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 scroll-reveal">
+          <div class="inline-flex items-center justify-center gap-2 text-xs font-bold tracking-widest text-brand-700 dark:text-brand-400 uppercase">
+            <span class="w-6 h-[2px] bg-brand-600"></span>
+            <span>Chặng đường Phát triển</span>
+            <span class="w-6 h-[2px] bg-brand-600"></span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-bold font-display tracking-tight text-stone-900 dark:text-white mt-2">
+            Học vấn Học thuật & Kinh nghiệm Thực chiến
+          </h2>
+          <p class="text-sm sm:text-base text-stone-600 dark:text-stone-400 mt-3">
+            Sự kết hợp giữa 2 ngôi trường đại học danh tiếng hàng đầu Việt Nam và môi trường làm việc hạ tầng viễn thông chuyên nghiệp.
+          </p>
+        </div>
+
+        <!-- Vertical Timeline Grid -->
+        <div class="max-w-4xl mx-auto space-y-10 relative">
+          
+          <!-- ITEM 1: UEH (Current) -->
+          <div class="relative pl-8 sm:pl-12 border-l-2 border-brand-500 dark:border-brand-600 pb-2 scroll-reveal">
+            <div class="absolute -left-[17px] top-1 w-8 h-8 rounded-full bg-brand-600 text-white flex items-center justify-center shadow-md ring-4 ring-white dark:ring-surface-dark">
+              <i data-lucide="book-open" class="w-4 h-4"></i>
+            </div>
+
+            <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-300">
+                  2024 – Hiện tại · Học viên Chuyên ngành
+                </span>
+                <span class="text-xs font-semibold text-stone-500 dark:text-stone-400 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> TP. Hồ Chí Minh
+                </span>
+              </div>
+
+              <h3 class="text-lg sm:text-xl font-bold font-display text-stone-900 dark:text-white">
+                Ngành Thương mại Điện tử (E-Commerce)
+              </h3>
+              <div class="text-sm font-semibold text-brand-700 dark:text-brand-400 mb-4">
+                Trường Đại học Kinh tế TP.HCM (UEH)
+              </div>
+
+              <p class="text-sm text-stone-600 dark:text-stone-300 leading-relaxed mb-4">
+                Chuyển dịch tư duy công nghệ sang tối ưu phễu chuyển đổi, hạ tầng số e-commerce, hành vi tiêu dùng trực tuyến và trải nghiệm mua sắm đa kênh (Omnichannel Experience). Nghiên cứu giải pháp thanh toán điện tử, quản trị tồn kho thời gian thực và chiến lược giữ chân khách hàng (Retention).
+              </p>
+
+              <!-- Tags / Competencies -->
+              <div class="flex flex-wrap gap-2 pt-2 border-t border-stone-100 dark:border-stone-800">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Tối ưu CRO & Funnel</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Hệ thống Thanh toán & Ví điện tử</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Quản trị Trải nghiệm Khách hàng (CX)</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Phát triển Ứng dụng TMĐT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ITEM 2: FPT Telecom (Work Experience) -->
+          <div class="relative pl-8 sm:pl-12 border-l-2 border-emerald-500 dark:border-emerald-600 pb-2 scroll-reveal">
+            <div class="absolute -left-[17px] top-1 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-md ring-4 ring-white dark:ring-surface-dark">
+              <i data-lucide="briefcase" class="w-4 h-4"></i>
+            </div>
+
+            <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-300">
+                  10/09/2024 – Hiện tại · Thực chiến chuyên nghiệp
+                </span>
+                <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 flex items-center gap-1">
+                  <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Đang công tác
+                </span>
+              </div>
+
+              <h3 class="text-lg sm:text-xl font-bold font-display text-stone-900 dark:text-white">
+                Kỹ thuật viên Pro (Pro Technician)
+              </h3>
+              <div class="text-sm font-semibold text-emerald-700 dark:text-emerald-400 mb-4">
+                Công ty Cổ phần Viễn thông FPT (FPT Telecom)
+              </div>
+
+              <ul class="space-y-2 text-sm text-stone-600 dark:text-stone-300 mb-4 list-disc list-inside">
+                <li>Xử lý đường truyền viễn thông cao cấp, hạ tầng mạng doanh nghiệp / cá nhân, đảm bảo độ trễ thấp và băng thông sẵn sàng cao.</li>
+                <li>Khắc phục sự cố kỹ thuật thực địa, đo kiểm suy hao quang, cấu hình thiết bị định tuyến (Router/Modem/Wi-Fi Mesh).</li>
+                <li>Chăm sóc khách hàng và tư vấn kỹ thuật theo chuẩn dịch vụ chuyên nghiệp "Pro" của tập đoàn FPT.</li>
+              </ul>
+
+              <!-- Key Takeaways -->
+              <div class="flex flex-wrap gap-2 pt-2 border-t border-stone-100 dark:border-stone-800">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-semibold">Tác phong Dịch vụ chuẩn Pro</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Quản trị Mạng & Băng thông</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Xử lý Sự cố Áp lực cao</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ITEM 3: HCMUT (Bachelor Degree) -->
+          <div class="relative pl-8 sm:pl-12 border-l-2 border-indigo-500 dark:border-indigo-600 scroll-reveal">
+            <div class="absolute -left-[17px] top-1 w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center shadow-md ring-4 ring-white dark:ring-surface-dark">
+              <i data-lucide="code-2" class="w-4 h-4"></i>
+            </div>
+
+            <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-300">
+                  2019 – 2023 · Cử nhân chính quy
+                </span>
+                <span class="text-xs font-semibold text-stone-500 dark:text-stone-400">
+                  Tốt nghiệp Cử nhân
+                </span>
+              </div>
+
+              <h3 class="text-lg sm:text-xl font-bold font-display text-stone-900 dark:text-white">
+                Cử nhân Khoa học Máy tính (Computer Science)
+              </h3>
+              <div class="text-sm font-semibold text-indigo-700 dark:text-indigo-400 mb-4">
+                Trường Đại học Bách Khoa TP.HCM (HCMUT - VNU-HCM)
+              </div>
+
+              <p class="text-sm text-stone-600 dark:text-stone-300 leading-relaxed mb-4">
+                Rèn luyện tư duy kỹ thuật nền tảng, kiến trúc hệ thống dữ liệu, mạng viễn thông và lập trình. Tích lũy kiến thức sâu sắc về cấu trúc dữ liệu và giải thuật (DSA), lập trình hướng đối tượng (OOP), cơ sở dữ liệu quan hệ/NoSQL và an toàn thông tin.
+              </p>
+
+              <!-- Tags / Competencies -->
+              <div class="flex flex-wrap gap-2 pt-2 border-t border-stone-100 dark:border-stone-800">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Thuật toán & Cấu trúc Dữ liệu</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Mạng máy tính & Bảo mật</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Kiến trúc Hệ thống Phân tán</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">Kỹ nghệ Phần mềm</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CORE COMPETENCIES & SKILLS ==================== -->
+    <section id="skills" class="py-20 bg-stone-50/70 dark:bg-stone-900/30 border-y border-stone-200/70 dark:border-surface-borderDark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 scroll-reveal">
+          <div class="inline-flex items-center justify-center gap-2 text-xs font-bold tracking-widest text-brand-700 dark:text-brand-400 uppercase">
+            <span class="w-6 h-[2px] bg-brand-600"></span>
+            <span>Năng lực Chuyên môn</span>
+            <span class="w-6 h-[2px] bg-brand-600"></span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-bold font-display tracking-tight text-stone-900 dark:text-white mt-2">
+            Hệ Kỹ năng Giao thoa Kỹ thuật & Kinh doanh Số
+          </h2>
+          <p class="text-sm sm:text-base text-stone-600 dark:text-stone-400 mt-3">
+            Sự tích hợp toàn diện từ tầng hạ tầng mạng vật lý, logic lập trình phần mềm cho đến giao diện người dùng và tối ưu doanh thu.
+          </p>
+        </div>
+
+        <!-- 3 Pillars Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Pillar 1: Software & Web Tech -->
+          <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card scroll-reveal">
+            <div class="w-12 h-12 rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-6">
+              <i data-lucide="terminal" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold font-display text-stone-900 dark:text-white mb-2">
+              Công nghệ Web & Phần mềm
+            </h3>
+            <p class="text-xs text-stone-500 dark:text-stone-400 mb-6">
+              Nền tảng kỹ sư máy tính vững vàng từ Bách Khoa TP.HCM.
+            </p>
+
+            <ul class="space-y-3.5 text-xs sm:text-sm">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Frontend: Semantic HTML5, CSS3, Tailwind CSS</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">JavaScript ES6+, DOM API, Single Page App</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Cơ sở dữ liệu: SQL, PostgreSQL, MongoDB, Schema Design</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Tối ưu hiệu năng: Core Web Vitals, Responsive Design</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pillar 2: E-Commerce & Growth -->
+          <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card scroll-reveal">
+            <div class="w-12 h-12 rounded-2xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-6">
+              <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold font-display text-stone-900 dark:text-white mb-2">
+              Thương mại Điện tử & Phễu Chuyển đổi
+            </h3>
+            <p class="text-xs text-stone-500 dark:text-stone-400 mb-6">
+              Tư duy số hóa kinh doanh từ Đại học Kinh tế TP.HCM (UEH).
+            </p>
+
+            <ul class="space-y-3.5 text-xs sm:text-sm">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Kiến trúc Sàn TMĐT & Phễu bán hàng (Checkout Funnel)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Tối ưu hóa tỷ lệ chuyển đổi (CRO) & Giảm Drop-off</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Tích hợp cổng thanh toán (QR Pay, MoMo, VNPay)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Chiến lược Bán hàng Đa kênh (Omnichannel) & SEO On-page</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pillar 3: Network Infrastructure & Pro Service -->
+          <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card scroll-reveal">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-6">
+              <i data-lucide="network" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold font-display text-stone-900 dark:text-white mb-2">
+              Hạ tầng Mạng & Tác phong Pro
+            </h3>
+            <p class="text-xs text-stone-500 dark:text-stone-400 mb-6">
+              Kinh nghiệm thực chiến tại Công ty Viễn thông FPT.
+            </p>
+
+            <ul class="space-y-3.5 text-xs sm:text-sm">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Đo kiểm, tối ưu hạ tầng mạng cáp quang FTTH</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Cấu hình Router, Switch, Access Point, Wi-Fi 6 Mesh</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Xử lý sự cố kỹ thuật thực địa chuẩn xác & tốc độ</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span class="text-stone-700 dark:text-stone-300">Dịch vụ chuẩn Pro: Giao tiếp, giải thích kỹ thuật & tận tâm</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== E-COMMERCE PHILOSOPHY & PROJECT VISION ==================== -->
+    <section id="philosophy" class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 scroll-reveal">
+          <div class="inline-flex items-center justify-center gap-2 text-xs font-bold tracking-widest text-brand-700 dark:text-brand-400 uppercase">
+            <span class="w-6 h-[2px] bg-brand-600"></span>
+            <span>Triết lý Học thuật & Ứng dụng Thực tiễn</span>
+            <span class="w-6 h-[2px] bg-brand-600"></span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-bold font-display tracking-tight text-stone-900 dark:text-white mt-2">
+            Định hướng Đề án: Phát triển Ứng dụng Thương mại Điện tử Hiện đại
+          </h2>
+          <p class="text-sm sm:text-base text-stone-600 dark:text-stone-400 mt-3">
+            Khẳng định thế mạnh giao thoa giữa tư duy hạ tầng kỹ thuật vững chắc (Bách Khoa - FPT) với tư duy tối ưu giải pháp kinh doanh số (UEH).
+          </p>
+        </div>
+
+        <!-- 4 Core Pillars of Modern E-Commerce Architecture -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="p-6 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm relative overflow-hidden group hover:border-brand-500 transition tech-card scroll-reveal">
+            <div class="text-4xl font-display font-extrabold text-stone-200 dark:text-stone-800 absolute top-4 right-4 group-hover:text-brand-500/20 transition">
+              01
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold font-display text-stone-900 dark:text-white mb-2">
+              High Availability & Tốc độ tải trang
+            </h3>
+            <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+              Trong TMĐT, mỗi 100ms trễ có thể làm giảm 7% doanh số. Áp dụng kỹ thuật CDN Caching, Lazy Loading tài nguyên và tối ưu Core Web Vitals để website luôn đạt tốc độ tối đa.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm relative overflow-hidden group hover:border-brand-500 transition tech-card scroll-reveal">
+            <div class="text-4xl font-display font-extrabold text-stone-200 dark:text-stone-800 absolute top-4 right-4 group-hover:text-brand-500/20 transition">
+              02
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-4">
+              <i data-lucide="mouse-pointer-click" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold font-display text-stone-900 dark:text-white mb-2">
+              Frictionless Checkout (Thanh toán Tinh gọn)
+            </h3>
+            <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+              Thiết kế luồng thanh toán không ma sát: auto-complete địa chỉ, hiển thị minh bạch phí vận chuyển, tích hợp đa cổng thanh toán (QR Pay, MoMo, VNPay, thẻ tín dụng) hạn chế tối đa Drop-off.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm relative overflow-hidden group hover:border-brand-500 transition tech-card scroll-reveal">
+            <div class="text-4xl font-display font-extrabold text-stone-200 dark:text-stone-800 absolute top-4 right-4 group-hover:text-brand-500/20 transition">
+              03
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+              <i data-lucide="database" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold font-display text-stone-900 dark:text-white mb-2">
+              Bảo toàn Dữ liệu & Tồn kho Real-time
+            </h3>
+            <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+              Áp dụng cơ chế khóa phân tán (Distributed Locking) ngăn chặn hiện tượng bán khống (Overselling) khi hàng nghìn khách hàng cùng thanh toán món hàng Flash Sale trong tích tắc.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm relative overflow-hidden group hover:border-brand-500 transition tech-card scroll-reveal">
+            <div class="text-4xl font-display font-extrabold text-stone-200 dark:text-stone-800 absolute top-4 right-4 group-hover:text-brand-500/20 transition">
+              04
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-purple-50 dark:bg-purple-950/60 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4">
+              <i data-lucide="smartphone" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold font-display text-stone-900 dark:text-white mb-2">
+              Mobile-First Commerce & Trải nghiệm
+            </h3>
+            <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+              Hơn 80% giao dịch TMĐT diễn ra trên thiết bị di động. Giao diện được thiết kế tối ưu với ngón tay cái (Thumb-zone design), hỗ trợ dark mode dịu mắt và đảm bảo tiêu chuẩn tiếp cận chuẩn chỉ.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Academic Callout Banner -->
+        <div class="mt-12 p-8 rounded-3xl bg-gradient-to-r from-amber-600/10 via-brand-600/10 to-indigo-600/10 border border-brand-500/30 flex flex-col md:flex-row items-center justify-between gap-6 scroll-reveal">
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-brand-700 dark:text-brand-400 font-bold text-xs uppercase tracking-wider">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              <span>Bài tập cá nhân môn học: Phát triển Ứng dụng Thương mại Điện tử</span>
+            </div>
+            <h3 class="text-lg font-bold font-display text-stone-900 dark:text-white">
+              Định hướng đề án cuối kỳ: Xây dựng Nền tảng Bán lẻ Đa kênh (Omnichannel Retail)
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600 dark:text-stone-300 max-w-2xl">
+              Đề án tập trung giải quyết bài toán đồng bộ hóa kho hàng thực tế với các gian hàng sàn (Shopee/TikTok Shop), tự động hóa thông báo vận đơn và tích hợp trợ lý gợi ý sản phẩm cá nhân hóa.
+            </p>
+          </div>
+          <a href="#contact" class="shrink-0 px-6 py-3 rounded-xl bg-stone-900 hover:bg-brand-600 text-white dark:bg-white dark:text-stone-900 dark:hover:bg-brand-500 dark:hover:text-white text-xs sm:text-sm font-semibold transition shadow-sm">
+            Trao đổi về Đề án
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="py-20 bg-stone-50/70 dark:bg-stone-900/40 border-t border-stone-200/80 dark:border-surface-borderDark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Left Column: Contact Information -->
+          <div class="lg:col-span-5 space-y-6 scroll-reveal">
+            <div>
+              <div class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-700 dark:text-brand-400 uppercase">
+                <span class="w-6 h-[2px] bg-brand-600"></span>
+                <span>Thông tin Liên hệ</span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-bold font-display text-stone-900 dark:text-white mt-2">
+                Kết nối & Trao đổi Cơ hội Hợp tác
+              </h2>
+              <p class="text-sm text-stone-600 dark:text-stone-400 mt-2 leading-relaxed">
+                Tôi luôn sẵn sàng đón nhận những phản hồi chuyên môn từ Giảng viên, cơ hội phát triển dự án công nghệ TMĐT hoặc thảo luận chuyên sâu về hạ tầng số.
+              </p>
+            </div>
+
+            <!-- Contact Details List -->
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+                <div class="w-10 h-10 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-brand-600 dark:text-brand-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="user" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-stone-400 font-medium">Họ và tên</span>
+                  <p class="text-sm font-semibold text-stone-900 dark:text-white">Lê Nguyễn Minh Trung (16/09/2001)</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-stone-400 font-medium">Email liên hệ</span>
+                  <p class="text-sm font-semibold text-stone-900 dark:text-white font-mono">trung.lenguyenminh@example.com</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-stone-400 font-medium">Công tác hiện tại</span>
+                  <p class="text-sm font-semibold text-stone-900 dark:text-white">Kỹ thuật viên Pro — FPT Telecom</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-sm tech-card">
+                <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-stone-400 font-medium">Khu vực hoạt động</span>
+                  <p class="text-sm font-semibold text-stone-900 dark:text-white">TP. Hồ Chí Minh, Việt Nam</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social / Academic Links -->
+            <div class="pt-4 flex items-center gap-3">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-white dark:bg-surface-cardDark border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300 hover:text-brand-600 dark:hover:text-brand-400 transition" aria-label="GitHub Profile">
+                <i data-lucide="github" class="w-5 h-5"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-white dark:bg-surface-cardDark border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300 hover:text-brand-600 dark:hover:text-brand-400 transition" aria-label="LinkedIn Profile">
+                <i data-lucide="linkedin" class="w-5 h-5"></i>
+              </a>
+              <button type="button" id="copy-email-btn" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white dark:bg-surface-cardDark border border-stone-200 dark:border-stone-800 text-xs font-semibold text-stone-700 dark:text-stone-300 hover:text-brand-600 transition">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+                <span id="copy-email-text">Sao chép Email</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Feedback / Message Form -->
+          <div class="lg:col-span-7 scroll-reveal">
+            <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-xl tech-card">
+              <h3 class="text-lg font-bold font-display text-stone-900 dark:text-white mb-1">
+                Gửi lời nhắn hoặc phản hồi đồ án
+              </h3>
+              <p class="text-xs text-stone-500 dark:text-stone-400 mb-6">
+                Mẫu gửi tin nhắn tương tác trực tiếp trên giao diện portfolio.
+              </p>
+
+              <!-- Form Alert Message -->
+              <div id="form-alert" class="hidden mb-6 p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 text-xs sm:text-sm flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 text-emerald-600 dark:text-emerald-400"></i>
+                <div>
+                  <span class="font-bold">Đã gửi tin nhắn thành công!</span>
+                  <p class="mt-0.5 text-xs">Cảm ơn bạn đã quan tâm và để lại lời nhắn. Tôi sẽ phản hồi sớm nhất qua email.</p>
+                </div>
+              </div>
+
+              <form id="contact-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="sender-name" class="block text-xs font-semibold text-stone-700 dark:text-stone-300 mb-1.5">
+                      Họ và tên của bạn *
+                    </label>
+                    <input type="text" id="sender-name" required placeholder="Nguyễn Văn A" class="w-full px-4 py-3 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 text-xs sm:text-sm text-stone-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition">
+                  </div>
+                  <div>
+                    <label for="sender-email" class="block text-xs font-semibold text-stone-700 dark:text-stone-300 mb-1.5">
+                      Địa chỉ Email *
+                    </label>
+                    <input type="email" id="sender-email" required placeholder="name@domain.com" class="w-full px-4 py-3 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 text-xs sm:text-sm text-stone-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="sender-subject" class="block text-xs font-semibold text-stone-700 dark:text-stone-300 mb-1.5">
+                    Mục đích liên hệ
+                  </label>
+                  <select id="sender-subject" class="w-full px-4 py-3 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 text-xs sm:text-sm text-stone-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition">
+                    <option value="academic">Nhận xét bài tập / Đồ án PTTMĐT</option>
+                    <option value="project">Hợp tác phát triển giải pháp E-Commerce</option>
+                    <option value="network">Trao đổi về hạ tầng viễn thông FPT</option>
+                    <option value="other">Giao lưu & kết nối chuyên môn khác</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="sender-message" class="block text-xs font-semibold text-stone-700 dark:text-stone-300 mb-1.5">
+                    Nội dung tin nhắn *
+                  </label>
+                  <textarea id="sender-message" rows="4" required placeholder="Chia sẻ ý kiến, câu hỏi hoặc lời nhắn của bạn tại đây..." class="w-full px-4 py-3 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 text-xs sm:text-sm text-stone-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition"></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-md shadow-brand-600/20 transition-all">
+                  <span>Gửi tin nhắn</span>
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-surface-light dark:bg-surface-dark border-t border-stone-200 dark:border-surface-borderDark py-12 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        
+        <!-- Identity Summary -->
+        <div class="flex items-center gap-3.5 text-center md:text-left">
+          <div class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center font-bold font-display shadow-sm">
+            MT
+          </div>
+          <div>
+            <span class="block text-sm font-bold text-stone-900 dark:text-white font-display">
+              Lê Nguyễn Minh Trung
+            </span>
+            <span class="block text-xs text-stone-500 dark:text-stone-400">
+              HCMUT (2019-2023) · UEH (2024-Nay) · FPT Telecom (Pro)
+            </span>
+          </div>
+        </div>
+
+        <!-- Academic Copyright Note -->
+        <div class="text-center md:text-right text-xs text-stone-500 dark:text-stone-400 space-y-1">
+          <p>© <span id="current-year">2026</span> Lê Nguyễn Minh Trung. Bản quyền bài tập cá nhân môn học.</p>
+          <p class="text-[11px] text-stone-400 dark:text-stone-500">Môn học: Phát triển Ứng dụng Thương mại Điện tử (PTTMĐT) - UEH</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING ACTION MENU / UTILITY DOCK ==================== -->
+  <aside id="floating-action-menu" class="fixed bottom-6 right-6 z-40 flex items-center gap-2 p-1.5 rounded-2xl bg-white/95 dark:bg-surface-cardDark/95 backdrop-blur-md border border-stone-200/90 dark:border-white/10 shadow-2xl transition-all" aria-label="Bảng điều khiển tiện ích">
+    
+    <!-- 1. Music Toggle Button with Dancing Soundwave Visualizer -->
+    <button id="toggle-audio-btn" type="button" class="group flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-brand-700 dark:text-brand-300 font-medium text-xs transition" title="Bật/Tắt Nhạc nền du dương (Acoustic / Piano)" aria-label="Bật hoặc tắt nhạc nền">
+      <i data-lucide="music" id="music-icon" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+      <span id="music-label" class="hidden sm:inline">Nhạc nền</span>
+      <div id="sound-wave" class="hidden flex items-center gap-0.5 text-brand-600 dark:text-brand-400">
+        <span class="sound-bar"></span>
+        <span class="sound-bar"></span>
+        <span class="sound-bar"></span>
+        <span class="sound-bar"></span>
+      </div>
+    </button>
+
+    <!-- 2. Falling Bubbles Festival 20/11 Toggle -->
+    <button id="toggle-bubbles-btn" type="button" class="p-2 rounded-xl hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-700 dark:text-stone-300 text-xs flex items-center gap-1.5 transition" title="Bật/Tắt chế độ hiệu ứng lễ hội 20/11" aria-label="Bật hoặc tắt bóng rơi lễ hội">
+      <span class="text-sm">🎈</span>
+      <span id="bubbles-status-text" class="hidden sm:inline font-medium text-brand-600 dark:text-brand-400">20/11: Bật</span>
+    </button>
+
+    <!-- 3. Wishes Book Modal Trigger -->
+    <button id="open-wishes-modal-btn" type="button" class="p-2 rounded-xl hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-700 dark:text-stone-300 text-xs flex items-center gap-1.5 transition" title="Xem Sổ Tri Ân 20/11" aria-label="Mở sổ tay lời chúc 20/11">
+      <span class="text-sm">💌</span>
+      <span class="hidden sm:inline font-medium">Sổ Tri Ân</span>
+    </button>
+
+    <!-- 4. Popped Bubbles Counter Pill -->
+    <div class="px-2.5 py-1 rounded-xl bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 text-[11px] font-semibold flex items-center gap-1" title="Số lượng bong bóng tri ân đã chạm nổ">
+      <span>💐</span>
+      <span id="popped-count">0</span>
+    </div>
+
+    <!-- 5. Back to Top Button -->
+    <button id="back-to-top-btn" type="button" class="hidden p-2 rounded-xl bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900 hover:bg-brand-600 dark:hover:bg-brand-500 dark:hover:text-white transition shadow-sm" title="Cuộn lên đầu trang" aria-label="Cuộn lên đầu trang">
+      <i data-lucide="arrow-up" class="w-4 h-4"></i>
+    </button>
+
+  </aside>
+
+  <!-- ==================== WISHES BOOK MODAL ==================== -->
+  <div id="wishes-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-stone-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="wishes-title">
+    <div class="relative w-full max-w-2xl max-h-[85vh] overflow-y-auto rounded-3xl bg-white dark:bg-surface-cardDark border border-stone-200 dark:border-stone-800 p-6 sm:p-8 shadow-2xl space-y-6">
+      
+      <div class="flex items-center justify-between border-b border-stone-100 dark:border-stone-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-400 flex items-center justify-center">
+            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 id="wishes-title" class="text-lg font-bold font-display text-stone-900 dark:text-white">
+              Sổ Tri Ân Ngày Nhà Giáo Việt Nam 20/11
+            </h3>
+            <p class="text-xs text-stone-500 dark:text-stone-400">
+              Kính gửi lời tri ân sâu sắc đến Quý Thầy Cô Trường ĐH Bách Khoa (HCMUT) & ĐH Kinh tế TP.HCM (UEH)
+            </p>
+          </div>
+        </div>
+        <button id="close-wishes-modal-btn" type="button" class="p-2 rounded-xl hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-500 hover:text-stone-800 dark:hover:text-white transition" aria-label="Đóng cửa sổ">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="wishes-full-list" class="space-y-3.5">
+        <!-- Rendered dynamically via JavaScript -->
+      </div>
+
+      <div class="pt-4 border-t border-stone-100 dark:border-stone-800 flex justify-end">
+        <button id="close-wishes-modal-btn-2" type="button" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition">
+          Đóng Sổ Tri Ân
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== QUICK CV MODAL ==================== -->
+  <div id="cv-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-stone-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="cv-title">
+    <div class="relative w-full max-w-xl max-h-[85vh] overflow-y-auto rounded-3xl bg-white dark:bg-surface-cardDark border border-stone-200 dark:border-stone-800 p-6 sm:p-8 shadow-2xl space-y-5">
+      
+      <div class="flex items-center justify-between border-b border-stone-100 dark:border-stone-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-100 text-brand-700 dark:bg-brand-950 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 id="cv-title" class="text-lg font-bold font-display text-stone-900 dark:text-white">
+              Tóm Tắt Hồ Sơ Năng Lực (CV Summary)
+            </h3>
+            <p class="text-xs text-stone-500 dark:text-stone-400">Lê Nguyễn Minh Trung (16/09/2001)</p>
+          </div>
+        </div>
+        <button id="close-cv-modal-btn" type="button" class="p-2 rounded-xl hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-500 hover:text-stone-800 dark:hover:text-white transition" aria-label="Đóng CV Modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="space-y-4 text-xs sm:text-sm">
+        <div class="p-4 rounded-2xl bg-stone-50 dark:bg-stone-900/60 border border-stone-200 dark:border-stone-800">
+          <h4 class="font-bold text-stone-900 dark:text-white mb-1">Mục tiêu & Định vị nghề nghiệp</h4>
+          <p class="text-stone-600 dark:text-stone-400 leading-relaxed text-xs">
+            Trở thành Chuyên gia Phát triển Giải pháp Thương mại Điện tử (E-Commerce Solution Architect), kết nối hoàn hảo giữa tầng kỹ thuật máy tính hiệu năng cao và giải pháp tăng trưởng doanh số số hóa.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-bold text-stone-900 dark:text-white">Lộ trình học vấn & Công tác</h4>
+          <div class="space-y-2 text-xs">
+            <div class="flex items-start gap-2">
+              <span class="w-2 h-2 rounded-full bg-brand-600 mt-1.5 shrink-0"></span>
+              <div>
+                <strong>2024 – Hiện tại:</strong> Học viên Thương mại Điện tử — ĐH Kinh tế TP.HCM (UEH).
+              </div>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-600 mt-1.5 shrink-0"></span>
+              <div>
+                <strong>10/09/2024 – Hiện tại:</strong> Kỹ thuật viên Pro — FPT Telecom. Xử lý đường truyền viễn thông cao cấp và hạ tầng mạng.
+              </div>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="w-2 h-2 rounded-full bg-indigo-600 mt-1.5 shrink-0"></span>
+              <div>
+                <strong>2019 – 2023:</strong> Cử nhân Khoa học Máy tính — ĐH Bách Khoa TP.HCM (HCMUT).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-bold text-stone-900 dark:text-white">Thế mạnh công nghệ</h4>
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <span class="px-2 py-0.5 rounded-md bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 font-medium">Semantic HTML5 / Tailwind CSS</span>
+            <span class="px-2 py-0.5 rounded-md bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 font-medium">JavaScript ES6+ / DOM API</span>
+            <span class="px-2 py-0.5 rounded-md bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 font-medium">SQL / PostgreSQL / Databases</span>
+            <span class="px-2 py-0.5 rounded-md bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 font-medium">FTTH / Routing / Wi-Fi Mesh</span>
+            <span class="px-2 py-0.5 rounded-md bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 font-medium">E-Commerce Checkout / CRO</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-stone-100 dark:border-stone-800 flex justify-between items-center">
+        <a href="#contact" class="text-xs font-semibold text-brand-600 dark:text-brand-400 hover:underline">
+          Liên hệ trực tiếp qua Email →
+        </a>
+        <button id="close-cv-modal-btn-2" type="button" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition">
+          Đóng
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // 1. Initialize Lucide Icons
+    lucide.createIcons();
+
+    // 2. Set Dynamic Year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 3. Theme Toggle Logic (Dark/Light with LocalStorage)
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const htmlElement = document.documentElement;
+
+    function applyInitialTheme() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        htmlElement.classList.add('dark');
+      } else {
+        htmlElement.classList.remove('dark');
+      }
+    }
+    applyInitialTheme();
+
+    themeToggleBtn.addEventListener('click', () => {
+      const isDark = htmlElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      lucide.createIcons();
+    });
+
+    // 4. Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileNavItems.forEach(item => {
+      item.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 5. Scroll Progress Bar & Back to Top Controller
+    const scrollProgressBar = document.getElementById('scroll-progress-bar');
+    const backToTopBtn = document.getElementById('back-to-top-btn');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      scrollProgressBar.style.width = scrollPercent + '%';
+
+      if (scrollTop > 350) {
+        backToTopBtn.classList.remove('hidden');
+      } else {
+        backToTopBtn.classList.add('hidden');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // 6. Scroll-Triggered Animations via IntersectionObserver
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    document.querySelectorAll('.scroll-reveal').forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // 7. Active Navigation Link Highlighting on Scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      const scrollY = window.pageYOffset;
+
+      sections.forEach(section => {
+        const sectionHeight = section.offsetHeight;
+        const sectionTop = section.offsetTop - 120;
+        const sectionId = section.getAttribute('id');
+
+        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+          current = sectionId;
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('text-brand-600', 'dark:text-brand-400', 'font-bold');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('text-brand-600', 'dark:text-brand-400', 'font-bold');
+        }
+      });
+    });
+
+    // 8. Contact Form Submission (Client-side interactive feedback)
+    const contactForm = document.getElementById('contact-form');
+    const formAlert = document.getElementById('form-alert');
+    const submitBtn = document.getElementById('submit-btn');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const originalText = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `
+        <svg class="animate-spin -ml-1 mr-2 h-4 w-4 text-white inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+        </svg>
+        <span>Đang gửi...</span>
+      `;
+
+      setTimeout(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+        formAlert.classList.remove('hidden');
+        contactForm.reset();
+        lucide.createIcons();
+
+        setTimeout(() => {
+          formAlert.classList.add('hidden');
+        }, 6000);
+      }, 900);
+    });
+
+    // ==================== 20/11 TEACHER'S DAY CELEBRATION SYSTEM ====================
+    const teacherDayWishes = [
+      {
+        category: "Tri Ân Toàn Diện",
+        quote: "Kính chúc quý Thầy Cô luôn tràn đầy nhiệt huyết, dồi dào sức khỏe và an yên trên hành trình gieo mầm tri thức, thắp sáng ước mơ cho bao thế hệ học trò!"
+      },
+      {
+        category: "Người Lái Đò Tri Thức",
+        quote: "Tri ân những 'người lái đò' thầm lặng — dẫu năm tháng đổi thay, ngọn lửa đam mê và sự tận tâm của Thầy Cô vẫn mãi là ngọn hải đăng soi sáng con đường chúng em tiến bước."
+      },
+      {
+        category: "Khoa học Máy tính · Bách Khoa (HCMUT)",
+        quote: "Kính gửi lời tri ân sâu sắc đến Quý Thầy Cô Đại học Bách Khoa TP.HCM — người đã tôi luyện cho em tư duy thuật toán chặt chẽ, kiến trúc hệ thống kiên định và bản lĩnh kỷ luật của một kỹ sư công nghệ."
+      },
+      {
+        category: "Thương mại Điện tử · UEH",
+        quote: "Tri ân Quý Thầy Cô Đại học Kinh tế TP.HCM (UEH) — người đã khai phóng tầm nhìn kinh doanh hiện đại, phân tích thị trường số và truyền cảm hứng kiến tạo giá trị thương mại điện tử phụng sự cộng đồng."
+      },
+      {
+        category: "Giao Thoa Công Nghệ & Kinh Doanh",
+        quote: "Thầy Cô dạy em hiểu rằng: công nghệ chỉ thực sự tỏa sáng khi giải quyết được bài toán thực tế, và kinh doanh chỉ bền vững khi xây dựng trên nền tảng đạo đức và chất lượng."
+      },
+      {
+        category: "Đạo Đức & Lẽ Sống",
+        quote: "Cảm ơn Thầy Cô vì không chỉ trao truyền tri thức học thuật sâu rộng, mà còn răn dạy chúng em cách sống chân thành, chính trực và luôn trách nhiệm với xã hội."
+      },
+      {
+        category: "Tôn Sư Trọng Đạo",
+        quote: "'Nhất tự vi sư, bán tự vi sư'. Kính chúc Quý Thầy Cô một ngày 20/11 ngập tràn sắc hoa tươi thắm, ấm áp tình thầy trò và đong đầy hạnh phúc!"
+      },
+      {
+        category: "Kỷ Nguyên Số & Giá Trị Vĩnh Hằng",
+        quote: "Thuật toán và công nghệ có thể đổi mới từng ngày, nhưng tấm lòng nhân hậu và sự tận tụy của Thầy Cô mãi là gia tài vô giá trường tồn cùng thời gian."
+      },
+      {
+        category: "Bệ Phóng Tương Lai",
+        quote: "Từng lời dặn dò ân cần, từng giờ phản biện đồ án nghiêm cẩn của Thầy Cô chính là bệ phóng vững chãi nhất giúp chúng em tự tin vươn xa trên con đường lập nghiệp."
+      },
+      {
+        category: "Khát Vọng Khai Phóng",
+        quote: "Tri thức chắp cánh tương lai — công ơn Thầy Cô tạc dạ ngàn đời. Kính chúc Quý Thầy Cô luôn giữ vững ngọn lửa nhiệt huyết bên từng trang giáo án thân thương!"
+      }
+    ];
+
+    // Web Audio API Context & Pop Sound Generator (Zero External Sound Dependency)
+    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    // Realistic Web Audio API Pop Sound Effect: Frequency sweep 800Hz -> 100Hz with exponential gain decay in 0.1s
+    function playPopSound() {
+      try {
+        const ctx = getAudioCtx();
+        const now = ctx.currentTime;
+        
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(800, now);
+        osc.frequency.exponentialRampToValueAtTime(100, now + 0.1);
+
+        gain.gain.setValueAtTime(0.4, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.1);
+
+        // Secondary subtle chime shimmer
+        const chime = ctx.createOscillator();
+        const chimeGain = ctx.createGain();
+        chime.type = 'triangle';
+        chime.frequency.setValueAtTime(1800, now + 0.02);
+        chime.frequency.exponentialRampToValueAtTime(2400, now + 0.14);
+        chimeGain.gain.setValueAtTime(0.12, now + 0.02);
+        chimeGain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+        chime.connect(chimeGain);
+        chimeGain.connect(ctx.destination);
+        chime.start(now + 0.02);
+        chime.stop(now + 0.14);
+      } catch (err) {
+        // Audio playback gracefully ignored if unavailable
+      }
+    }
+
+    // Dual-Engine Background Music (HTML5 Audio + Web Audio Synth Fallback)
+    const bgAudio = document.getElementById('bg-audio');
+    const toggleAudioBtn = document.getElementById('toggle-audio-btn');
+    const soundWave = document.getElementById('sound-wave');
+    const musicIcon = document.getElementById('music-icon');
+    const musicLabel = document.getElementById('music-label');
+
+    let isMusicPlaying = false;
+    let synthTimer = null;
+    let synthNoteStep = 0;
+
+    // Peaceful pentatonic melody progression for synth fallback
+    const pentatonicNotes = [
+      261.63, 329.63, 392.00, 523.25, 392.00, 329.63,
+      220.00, 261.63, 329.63, 440.00, 329.63, 261.63,
+      174.61, 220.00, 261.63, 349.23, 261.63, 220.00,
+      196.00, 246.94, 293.66, 392.00, 293.66, 246.94
+    ];
+
+    function playSynthNote(freq) {
+      if (!isMusicPlaying) return;
+      try {
+        const ctx = getAudioCtx();
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.05, now + 0.06);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.2);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 1.25);
+      } catch (e) {}
+    }
+
+    function startMusic() {
+      isMusicPlaying = true;
+      soundWave.classList.remove('hidden');
+      musicIcon.classList.add('hidden');
+      toggleAudioBtn.classList.add('bg-amber-500/25', 'ring-2', 'ring-amber-500/40');
+      musicLabel.textContent = 'Đang phát';
+
+      // Attempt HTML5 Audio first
+      const playPromise = bgAudio.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          // If HTML5 audio is blocked or fails, use Web Audio API Synth seamlessly!
+          getAudioCtx();
+          if (!synthTimer) {
+            synthTimer = setInterval(() => {
+              const note = pentatonicNotes[synthNoteStep % pentatonicNotes.length];
+              playSynthNote(note);
+              synthNoteStep++;
+            }, 450);
+          }
+        });
+      }
+    }
+
+    function stopMusic() {
+      isMusicPlaying = false;
+      bgAudio.pause();
+      if (synthTimer) {
+        clearInterval(synthTimer);
+        synthTimer = null;
+      }
+      soundWave.classList.add('hidden');
+      musicIcon.classList.remove('hidden');
+      toggleAudioBtn.classList.remove('bg-amber-500/25', 'ring-2', 'ring-amber-500/40');
+      musicLabel.textContent = 'Nhạc nền';
+    }
+
+    toggleAudioBtn.addEventListener('click', () => {
+      if (!isMusicPlaying) {
+        startMusic();
+      } else {
+        stopMusic();
+      }
+    });
+
+    // Capture first user interaction anywhere to unlock audio autoplay
+    function unlockAudioOnFirstInteraction() {
+      getAudioCtx();
+      window.removeEventListener('click', unlockAudioOnFirstInteraction);
+      window.removeEventListener('keydown', unlockAudioOnFirstInteraction);
+      window.removeEventListener('touchstart', unlockAudioOnFirstInteraction);
+    }
+    window.addEventListener('click', unlockAudioOnFirstInteraction, { once: true });
+    window.addEventListener('keydown', unlockAudioOnFirstInteraction, { once: true });
+    window.addEventListener('touchstart', unlockAudioOnFirstInteraction, { once: true });
+
+    // ==================== MULTI-SHAPED FALLING BUBBLES ====================
+    const bubbleContainer = document.getElementById('teacher-day-container');
+    const toastContainer = document.getElementById('teacher-day-toast-container');
+    const poppedCountEl = document.getElementById('popped-count');
+    const toggleBubblesBtn = document.getElementById('toggle-bubbles-btn');
+    const bubblesStatusText = document.getElementById('bubbles-status-text');
+
+    let isBubblesActive = true;
+    let poppedCount = 0;
+    const MAX_BUBBLES = 18;
+    const bubbles = [];
+
+    // 5 SVG Shape Templates
+    const bubbleShapes = [
+      // 1. Glossy Soap Bubble
+      {
+        name: 'orb',
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full drop-shadow-md">
+                <defs>
+                  <radialGradient id="grad-orb" cx="35%" cy="35%" r="65%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+                    <stop offset="40%" stop-color="#fde68a" stop-opacity="0.6"/>
+                    <stop offset="80%" stop-color="#f59e0b" stop-opacity="0.45"/>
+                    <stop offset="100%" stop-color="#d97706" stop-opacity="0.8"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="20" cy="20" r="18" fill="url(#grad-orb)" stroke="rgba(255,255,255,0.8)" stroke-width="1.2"/>
+                <ellipse cx="14" cy="12" rx="4" ry="2" fill="white" opacity="0.8" transform="rotate(-30 14 12)"/>
+              </svg>`
+      },
+      // 2. Pastel Gratitude Heart
+      {
+        name: 'heart',
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full drop-shadow-md">
+                <defs>
+                  <linearGradient id="grad-heart" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fda4af" stop-opacity="0.95"/>
+                    <stop offset="50%" stop-color="#fb7185" stop-opacity="0.85"/>
+                    <stop offset="100%" stop-color="#e11d48" stop-opacity="0.75"/>
+                  </linearGradient>
+                </defs>
+                <path d="M20 33.5s-13-8.2-13-17.5a8 8 0 0 1 13-6.2 8 8 0 0 1 13 6.2c0 9.3-13 17.5-13 17.5z" 
+                      fill="url(#grad-heart)" stroke="rgba(255,255,255,0.85)" stroke-width="1.2"/>
+              </svg>`
+      },
+      // 3. Blooming Flower
+      {
+        name: 'flower',
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full drop-shadow-md">
+                <g fill="#fef08a" stroke="#f59e0b" stroke-width="0.8" opacity="0.92">
+                  <circle cx="20" cy="11" r="5"/>
+                  <circle cx="29" cy="20" r="5"/>
+                  <circle cx="20" cy="29" r="5"/>
+                  <circle cx="11" cy="20" r="5"/>
+                  <circle cx="20" cy="20" r="6" fill="#f59e0b" stroke="#d97706" stroke-width="1"/>
+                </g>
+              </svg>`
+      },
+      // 4. Graduation Cap / Wisdom Book
+      {
+        name: 'book',
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full drop-shadow-md">
+                <rect x="8" y="10" width="24" height="20" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2" opacity="0.9"/>
+                <line x1="20" y1="10" x2="20" y2="30" stroke="#c2410c" stroke-width="1.2"/>
+                <line x1="12" y1="15" x2="17" y2="15" stroke="#9a3412" stroke-width="1"/>
+                <line x1="12" y1="19" x2="17" y2="19" stroke="#9a3412" stroke-width="1"/>
+                <line x1="23" y1="15" x2="28" y2="15" stroke="#9a3412" stroke-width="1"/>
+                <line x1="23" y1="19" x2="28" y2="19" stroke="#9a3412" stroke-width="1"/>
+              </svg>`
+      },
+      // 5. Sparkling Golden Star
+      {
+        name: 'star',
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full drop-shadow-md">
+                <polygon points="20,4 24,14 35,16 27,24 29,35 20,29 11,35 13,24 5,16 16,14" 
+                         fill="#fde047" stroke="#ca8a04" stroke-width="1" opacity="0.92"/>
+              </svg>`
+      }
+    ];
+
+    class Bubble {
+      constructor(isInitial = false) {
+        this.el = document.createElement('div');
+        this.el.className = 'bubble-item';
+        this.reset(isInitial);
+        
+        this.el.addEventListener('click', (e) => this.pop(e));
+        this.el.addEventListener('touchstart', (e) => {
+          e.preventDefault();
+          this.pop(e.touches[0]);
+        }, { passive: false });
+
+        bubbleContainer.appendChild(this.el);
+      }
+
+      reset(isInitial = false) {
+        const shape = bubbleShapes[Math.floor(Math.random() * bubbleShapes.length)];
+        this.el.innerHTML = shape.svg;
+        
+        this.size = Math.floor(Math.random() * 22) + 32; // 32px to 54px
+        this.el.style.width = `${this.size}px`;
+        this.el.style.height = `${this.size}px`;
+
+        this.x = Math.random() * (window.innerWidth - this.size);
+        this.baseX = this.x;
+        this.y = isInitial ? Math.random() * (window.innerHeight - 60) : -60 - Math.random() * 90;
+        
+        this.speedY = 0.85 + Math.random() * 1.35; // Gentle downward drifting
+        this.swayAmp = 15 + Math.random() * 32;
+        this.swayFreq = 0.015 + Math.random() * 0.02;
+        this.time = Math.random() * 100;
+        this.rotation = Math.random() * 360;
+        this.rotSpeed = (Math.random() - 0.5) * 1.2;
+        this.opacity = 0.75 + Math.random() * 0.25;
+
+        this.updateStyle();
+      }
+
+      updateStyle() {
+        this.el.style.transform = `translate3d(${this.x.toFixed(1)}px, ${this.y.toFixed(1)}px, 0) rotate(${this.rotation.toFixed(1)}deg)`;
+        this.el.style.opacity = this.opacity;
+      }
+
+      step() {
+        if (!isBubblesActive) return;
+        this.time += 1;
+        this.y += this.speedY;
+        this.x = this.baseX + Math.sin(this.time * this.swayFreq) * this.swayAmp;
+        this.rotation += this.rotSpeed;
+
+        if (this.y > window.innerHeight + 50) {
+          this.reset(false);
+        } else {
+          this.updateStyle();
+        }
+      }
+
+      pop(e) {
+        const rect = this.el.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+
+        // 1. Play realistic Web Audio API pop sound
+        playPopSound();
+
+        // 2. Burst dazzling confetti particles via Canvas-Confetti CDN & Floating Mini-Stars
+        if (typeof confetti === 'function') {
+          confetti({
+            particleCount: 36,
+            spread: 65,
+            origin: {
+              x: centerX / window.innerWidth,
+              y: centerY / window.innerHeight
+            },
+            colors: ['#f59e0b', '#fb7185', '#6366f1', '#10b981', '#f43f5e', '#e0e7ff'],
+            ticks: 180,
+            gravity: 1.1,
+            scalar: 0.95
+          });
+        }
+        createSparkleBurst(centerX, centerY);
+
+        // 3. Increment counter pill
+        poppedCount++;
+        poppedCountEl.textContent = poppedCount;
+
+        // 4. Show a random 20/11 wish toast modal
+        const wish = teacherDayWishes[Math.floor(Math.random() * teacherDayWishes.length)];
+        showWishToast(wish, poppedCount);
+
+        // 5. Reset bubble to the top
+        this.reset(false);
+      }
+    }
+
+    // Initialize bubble pool
+    for (let i = 0; i < MAX_BUBBLES; i++) {
+      bubbles.push(new Bubble(true));
+    }
+
+    // Animation Loop
+    function animateBubbles() {
+      if (isBubblesActive) {
+        for (let i = 0; i < bubbles.length; i++) {
+          bubbles[i].step();
+        }
+      }
+      requestAnimationFrame(animateBubbles);
+    }
+    requestAnimationFrame(animateBubbles);
+
+    // Toggle Bubbles Mode on/off
+    toggleBubblesBtn.addEventListener('click', () => {
+      isBubblesActive = !isBubblesActive;
+      bubbleContainer.style.display = isBubblesActive ? 'block' : 'none';
+      bubblesStatusText.textContent = isBubblesActive ? '20/11: Bật' : '20/11: Tắt';
+      toggleBubblesBtn.classList.toggle('text-brand-600', isBubblesActive);
+    });
+
+    // ==================== FLOATING WISH TOAST DISPLAY ====================
+    function showWishToast(wish, count) {
+      toastContainer.innerHTML = '';
+
+      const toast = document.createElement('div');
+      toast.className = 'wish-toast-enter w-full p-4 sm:p-5 rounded-3xl bg-white/95 dark:bg-surface-cardDark/95 border-2 border-amber-400 dark:border-amber-600 shadow-2xl backdrop-blur-md relative transition-all';
+      toast.innerHTML = `
+        <div class="flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-amber-500 to-rose-500 text-white flex items-center justify-center shrink-0 shadow-md">
+            <span class="text-xl">🌸</span>
+          </div>
+          <div class="space-y-1 pr-6">
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 bg-amber-100 dark:bg-amber-950/70 px-2.5 py-0.5 rounded-full">
+                ${wish.category}
+              </span>
+              <span class="text-[11px] text-stone-500 dark:text-stone-400 font-medium">
+                Lời tri ân #${count}
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm font-medium text-stone-800 dark:text-stone-100 leading-relaxed italic">
+              "${wish.quote}"
+            </p>
+          </div>
+          <button type="button" class="absolute top-3 right-3 text-stone-400 hover:text-stone-600 dark:hover:text-stone-200 p-1" aria-label="Đóng lời chúc">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      `;
+
+      toast.querySelector('button').addEventListener('click', () => {
+        toast.remove();
+      });
+
+      toastContainer.appendChild(toast);
+
+      setTimeout(() => {
+        if (toast.parentNode) {
+          toast.remove();
+        }
+      }, 6500);
+    }
+
+    // ==================== WISHES BOOK MODAL LOGIC ====================
+    const wishesModal = document.getElementById('wishes-modal');
+    const openWishesBtn = document.getElementById('open-wishes-modal-btn');
+    const closeWishesBtn = document.getElementById('close-wishes-modal-btn');
+    const closeWishesBtn2 = document.getElementById('close-wishes-modal-btn-2');
+    const wishesFullList = document.getElementById('wishes-full-list');
+
+    function renderWishesList() {
+      wishesFullList.innerHTML = teacherDayWishes.map((w, idx) => `
+        <div class="p-4 rounded-2xl bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-1.5 hover:border-brand-500/50 transition">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-bold text-brand-700 dark:text-brand-400">
+              #${idx + 1}. ${w.category}
+            </span>
+            <span class="text-stone-400 text-[11px]">20/11</span>
+          </div>
+          <p class="text-xs sm:text-sm text-stone-700 dark:text-stone-200 italic leading-relaxed">
+            "${w.quote}"
+          </p>
+        </div>
+      `).join('');
+    }
+    renderWishesList();
+
+    openWishesBtn.addEventListener('click', () => {
+      wishesModal.classList.remove('hidden');
+      lucide.createIcons();
+    });
+    closeWishesBtn.addEventListener('click', () => wishesModal.classList.add('hidden'));
+    closeWishesBtn2.addEventListener('click', () => wishesModal.classList.add('hidden'));
+    wishesModal.addEventListener('click', (e) => {
+      if (e.target === wishesModal) wishesModal.classList.add('hidden');
+    });
+
+    // ==================== QUICK CV MODAL LOGIC ====================
+    const cvModal = document.getElementById('cv-modal');
+    const openCvBtn = document.getElementById('open-cv-modal-btn');
+    const closeCvBtn = document.getElementById('close-cv-modal-btn');
+    const closeCvBtn2 = document.getElementById('close-cv-modal-btn-2');
+    const copyEmailBtn = document.getElementById('copy-email-btn');
+    const copyEmailText = document.getElementById('copy-email-text');
+
+    if (openCvBtn) {
+      openCvBtn.addEventListener('click', () => {
+        cvModal.classList.remove('hidden');
+        lucide.createIcons();
+      });
+    }
+    if (closeCvBtn) closeCvBtn.addEventListener('click', () => cvModal.classList.add('hidden'));
+    if (closeCvBtn2) closeCvBtn2.addEventListener('click', () => cvModal.classList.add('hidden'));
+    if (cvModal) {
+      cvModal.addEventListener('click', (e) => {
+        if (e.target === cvModal) cvModal.classList.add('hidden');
+      });
+    }
+
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText('trung.lenguyenminh@example.com').then(() => {
+          copyEmailText.textContent = 'Đã sao chép!';
+          setTimeout(() => {
+            copyEmailText.textContent = 'Sao chép Email';
+          }, 2500);
+        });
+      });
+    }
+
+    // Escape Key to close modals
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        wishesModal.classList.add('hidden');
+        if (cvModal) cvModal.classList.add('hidden');
+      }
+    });
+
+    // ==================== CREATIVE VISUAL ENHANCEMENTS ====================
+
+    // 1. Floating Sparkle Stars Micro-Burst
+    function createSparkleBurst(x, y) {
+      const starCount = 6;
+      for (let i = 0; i < starCount; i++) {
+        const star = document.createElement('div');
+        star.className = 'sparkle-burst text-amber-400 dark:text-amber-300';
+        star.innerHTML = `
+          <svg class="w-4 h-4 filter drop-shadow" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/>
+          </svg>
+        `;
+        const angle = (Math.PI * 2 * i) / starCount + (Math.random() - 0.5);
+        const distance = 42 + Math.random() * 48;
+        const dx = Math.cos(angle) * distance;
+        const dy = Math.sin(angle) * distance - 24;
+        const rot = (Math.random() - 0.5) * 360;
+
+        star.style.left = `${x}px`;
+        star.style.top = `${y}px`;
+        star.style.setProperty('--dx', `${dx.toFixed(1)}px`);
+        star.style.setProperty('--dy', `${dy.toFixed(1)}px`);
+        star.style.setProperty('--rot', `${rot.toFixed(1)}deg`);
+
+        document.body.appendChild(star);
+        setTimeout(() => star.remove(), 900);
+      }
+    }
+
+    // 2. Ambient Cursor Spotlight Follower
+    const ambientGlow = document.getElementById('ambient-glow');
+    if (ambientGlow) {
+      let mouseX = -1000, mouseY = -1000;
+      let currentX = -1000, currentY = -1000;
+      let glowVisible = false;
+
+      window.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        if (!glowVisible) {
+          glowVisible = true;
+          ambientGlow.style.opacity = '1';
+        }
+      });
+
+      window.addEventListener('mouseleave', () => {
+        glowVisible = false;
+        ambientGlow.style.opacity = '0';
+      });
+
+      function renderGlow() {
+        currentX += (mouseX - currentX) * 0.12;
+        currentY += (mouseY - currentY) * 0.12;
+        ambientGlow.style.left = currentX.toFixed(1) + 'px';
+        ambientGlow.style.top = currentY.toFixed(1) + 'px';
+        requestAnimationFrame(renderGlow);
+      }
+      requestAnimationFrame(renderGlow);
+    }
+
+    // 3. Real-Time 3D Mouse Tilt with Perspective on Tech Cards
+    document.querySelectorAll('.tech-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -5.5;
+        const rotateY = ((x - centerX) / centerX) * 5.5;
+        card.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-5px)`;
+      });
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+
+    // 4. Hero Subtitle Dynamic Typewriter
+    const typewriterElement = document.getElementById('typewriter-text');
+    if (typewriterElement) {
+      const roles = [
+        "Technology & E-Commerce Specialist",
+        "Cử nhân Khoa học Máy tính — HCMUT",
+        "Học viên TMĐT Chuyên sâu — UEH",
+        "Kỹ thuật viên Pro — FPT Telecom",
+        "Kiến tạo Giải pháp Số & Tối ưu CRO"
+      ];
+      let roleIdx = 0;
+      let charIdx = 0;
+      let isDeleting = false;
+      let typingSpeed = 75;
+
+      function typeEffect() {
+        const currentRole = roles[roleIdx];
+        if (isDeleting) {
+          typewriterElement.textContent = currentRole.substring(0, charIdx - 1);
+          charIdx--;
+          typingSpeed = 30;
+        } else {
+          typewriterElement.textContent = currentRole.substring(0, charIdx + 1);
+          charIdx++;
+          typingSpeed = 70;
+        }
+
+        if (!isDeleting && charIdx === currentRole.length) {
+          typingSpeed = 2200;
+          isDeleting = true;
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          roleIdx = (roleIdx + 1) % roles.length;
+          typingSpeed = 400;
+        }
+
+        setTimeout(typeEffect, typingSpeed);
+      }
+      typeEffect();
+    }
+
+    // 5. Animated Number Counters on Scroll
+    const statCounters = document.querySelectorAll('.stat-counter');
+    if (statCounters.length > 0) {
+      const statObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            const target = parseFloat(el.getAttribute('data-target'));
+            const suffix = el.getAttribute('data-suffix') || '';
+            const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+            const duration = 1200;
+            const startTime = performance.now();
+
+            function animateNumber(now) {
+              const elapsed = now - startTime;
+              const progress = Math.min(elapsed / duration, 1);
+              const easeProgress = 1 - Math.pow(1 - progress, 3);
+              const current = target * easeProgress;
+              el.textContent = (decimals > 0 ? current.toFixed(decimals) : Math.floor(current)) + suffix;
+              if (progress < 1) {
+                requestAnimationFrame(animateNumber);
+              }
+            }
+            requestAnimationFrame(animateNumber);
+            obs.unobserve(el);
+          }
+        });
+      }, { threshold: 0.4 });
+
+      statCounters.forEach(sc => statObserver.observe(sc));
+    }
+
+    // 6. Subtle Ripple Wave on Button Clicks
+    document.querySelectorAll('button, a.rounded-xl').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        if (this.id === 'toggle-audio-btn' || this.classList.contains('bubble-item')) return;
+        const rect = this.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const ripple = document.createElement('span');
+        ripple.className = 'ripple-wave';
+        const size = Math.max(rect.width, rect.height);
+        ripple.style.width = ripple.style.height = `${size}px`;
+        ripple.style.left = `${x - size / 2}px`;
+        ripple.style.top = `${y - size / 2}px`;
+        if (getComputedStyle(this).position === 'static') {
+          this.style.position = 'relative';
+        }
+        this.style.overflow = 'hidden';
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 600);
+      });
+    });
+  </script>
+</body>
+</html>
