@@ -1,0 +1,174 @@
+/* =========================================================
+   1. NỀN TOÀN TRANG (body)
+   ========================================================= */
+body {
+  /* Hình ảnh nền: dùng trực tiếp logo UEH qua CSS background trên body (không tạo thẻ HTML thừa) */
+  background-image: url("https://ueh.edu.vn/images/logo-header.png");
+
+  /* Kích cỡ hình nền rộng 30px, chiều cao tự động giữ đúng tỷ lệ logo */
+  background-size: 30px auto;
+
+  /* Lặp lại hình nền theo cả chiều ngang và chiều dọc khắp trang */
+  background-repeat: repeat;
+
+  /* Cố định hình nền khi người dùng cuộn trang */
+  background-attachment: fixed;
+
+  /* Chống bôi đen văn bản (không cho copy) và vô hiệu hóa thao tác chuột trên toàn trang */
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+
+  /* Thiết lập font chữ cơ bản, khoảng đệm và chiều cao tối thiểu để dễ thử cuộn trang */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 40px 24px;
+  min-height: 120vh;
+}
+
+/* Khung bao nội dung ở giữa trang để bố cục gọn gàng, dễ quan sát */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* =========================================================
+   2. ĐOẠN VĂN 1: "Đại học UEH"
+   ========================================================= */
+.doan-1 {
+  /* Màu chữ xanh dương */
+  color: blue;
+
+  /* Căn lề giữa theo chiều ngang */
+  text-align: center;
+
+  /* Kiểu chữ in đậm */
+  font-weight: bold;
+
+  /* Kiểu chữ gạch chân */
+  text-decoration: underline;
+
+  /* Cỡ chữ 30px */
+  font-size: 30px;
+
+  /* Khoảng cách phía trên và dưới đoạn văn */
+  margin: 24px 0;
+}
+
+/* =========================================================
+   3. ĐOẠN VĂN 2: "Khoa CNTTD"
+   ========================================================= */
+.doan-2 {
+  /* Màu chữ đỏ mờ 50% (dùng rgba để CHỈ làm mờ chữ, giữ nguyên nền xám và viền vàng) */
+  color: rgba(255, 0, 0, 0.5);
+
+  /* Lưu ý: Nếu giảng viên yêu cầu dùng thuộc tính opacity chuẩn cơ bản,
+     bạn có thể đổi color thành "red;" và bỏ chú thích dòng dưới đây
+     (opacity sẽ làm mờ cả chữ, nền và viền cùng lúc): */
+  /* opacity: 0.5; */
+
+  /* Căn lề phải */
+  text-align: right;
+
+  /* Kiểu chữ in nghiêng */
+  font-style: italic;
+
+  /* Đường viền dày 2px, kiểu nét chấm (dotted), màu vàng */
+  border: 2px dotted yellow;
+
+  /* Bo tròn 4 góc của khung viền với bán kính 10px */
+  border-radius: 10px;
+
+  /* Màu nền xám (có thể đổi thành từ khóa gray nếu muốn đậm hơn) */
+  background-color: #cccccc;
+
+  /* Cỡ chữ 15px */
+  font-size: 15px;
+
+  /* Tạo khoảng cách bên trong khung để chữ không sát đường viền */
+  padding: 16px 20px;
+  margin: 24px 0;
+}
+
+/* =========================================================
+   4. ĐOẠN VĂN / LIÊN KẾT 3: "BIT-UEH"
+   ========================================================= */
+.doan-3 {
+  /* Căn giữa thẻ liên kết trong đoạn văn */
+  text-align: center;
+  margin-top: 36px;
+}
+
+.bit-link {
+  /* Bỏ đường gạch chân mặc định của thẻ <a> */
+  text-decoration: none;
+
+  /* Cho phép đặt padding và hiệu ứng mượt mà như một khối nội tuyến */
+  display: inline-block;
+
+  /* Khoảng đệm bên trong để nền trắng (#ffffff) bao trọn chữ và bóng đổ đẹp mắt */
+  padding: 12px 28px;
+  border-radius: 8px;
+
+  /* Chữ lớn, in đậm và giãn chữ nhẹ cho nổi bật */
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 3px;
+
+  /* Màu chữ xanh cốm nổi bật */
+  color: #a7dd3c;
+
+  /* Màu nền trắng phía sau logo chữ */
+  background-color: #ffffff;
+
+  /* Hiệu ứng đổ bóng chữ nhiều lớp (3D + phát sáng đa sắc) */
+  text-shadow:
+    2px 0 0 #800040,
+    3px 2px 0 rgba(77, 0, 38, 0.5),
+    3px 0 3px #ff002b,
+    5px 0 3px #800015,
+    6px 2px 3px rgba(77, 0, 13, 0.5),
+    6px 0 9px #ff5500,
+    8px 0 9px #802a00,
+    9px 2px 9px rgba(77, 25, 0, 0.5),
+    9px 0 18px #ffd500,
+    11px 0 18px #806a00,
+    12px 2px 18px rgba(77, 66, 0, 0.5),
+    12px 0 30px #d4ff00,
+    14px 0 30px #6a8000,
+    15px 2px 30px rgba(64, 77, 0, 0.5),
+    15px 0 45px #80ff00,
+    17px 0 45px #408000,
+    17px 2px 45px rgba(38, 77, 0, 0.5);
+
+  /* Mặc định bị vô hiệu hóa chuột theo body (pointer-events: none).
+     Bỏ chú thích dòng dưới nếu muốn riêng thẻ link "BIT-UEH" vẫn bấm được: */
+  /* pointer-events: auto; */
+
+  /* Hiệu ứng chuyển đổi mượt khi rê chuột vào liên kết */
+  transition: transform 0.25s ease;
+}
+
+/* Hiệu ứng khi di chuột (hover) vào chữ "BIT-UEH" */
+.bit-link:hover {
+  /* Nâng nhẹ chữ lên trên 2px mà vẫn giữ nguyên màu và bóng chữ */
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   5. KHỐI HÌNH NGÔI SAO Ở CHÍNH GIỮA TRANG
+   ========================================================= */
+.clipped {
+  /* Kích thước khối vuông làm khung cắt ngôi sao */
+  width: 200px;
+  height: 200px;
+
+  /* Căn giữa theo chiều ngang và tạo khoảng cách trên/dưới */
+  margin: 20px auto;
+
+  /* Màu nền vàng nổi bật */
+  background-color: gold;
+
+  /* Cắt khối hình vuông thành hình ngôi sao 5 cánh bằng tọa độ đa giác */
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
