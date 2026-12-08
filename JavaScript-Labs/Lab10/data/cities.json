@@ -1,0 +1,16 @@
+[
+  { "id": 1, "name": "Athens", "country": "Greece" },
+  { "id": 2, "name": "Battle", "country": "United Kingdom" },
+  { "id": 3, "name": "Berlin", "country": "Germany" },
+  { "id": 4, "name": "Budapest", "country": "Hungary" },
+  { "id": 5, "name": "Calgary", "country": "Canada" },
+  { "id": 6, "name": "Florence", "country": "Italy" },
+  { "id": 7, "name": "London", "country": "United Kingdom" },
+  { "id": 8, "name": "Lunenburg", "country": "Canada" },
+  { "id": 9, "name": "Madrid", "country": "Spain" },
+  { "id": 10, "name": "Nassau", "country": "Bahamas" },
+  { "id": 11, "name": "New York", "country": "United States" },
+  { "id": 12, "name": "Ottawa", "country": "Canada" },
+  { "id": 13, "name": "Rome", "country": "Italy" },
+  { "id": 14, "name": "Venice", "country": "Italy" }
+]

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <meta name="description" content="Portfolio tổng hợp thực hành JavaScript Labs (Lab 08, Lab 09, Lab 10) môn Phát triển ứng dụng Thương mại điện tử - UEH của Lê Nguyễn Minh Trung." />
+   <title>JavaScript Labs Portfolio (Lab 08 – 10) | Lê Nguyễn Minh Trung</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com" />
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+   <!-- Thanh tiến trình cuộn trang -->
+   <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+   <!-- Thanh điều hướng chính -->
+   <nav class="top-nav" aria-label="Điều hướng chính">
+      <div class="container nav-inner">
+         <a class="brand" href="#profile">
+            <span class="brand-badge">JS</span>
+            <span>JavaScript Labs</span>
+         </a>
+         <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+         </button>
+         <ul id="nav-menu" class="nav-links">
+            <li><a href="#intro">Giới thiệu</a></li>
+            <li><a href="#labs">3 Bài Lab</a></li>
+            <li><a href="#skills">Kỹ năng</a></li>
+            <li><a href="#reflection">Tự đánh giá</a></li>
+            <li class="nav-lab-group" aria-label="Truy cập nhanh 3 bài Lab">
+               <a class="nav-cta" href="Lab08/index.html">Lab 08</a>
+               <a class="nav-cta" href="Lab09/index.html">Lab 09</a>
+               <a class="nav-cta" href="Lab10/index.html">Lab 10</a>
+            </li>
+         </ul>
+      </div>
+   </nav>
+
+   <!-- 1. Header & Profile Card -->
+   <header id="profile" class="hero">
+      <div class="container">
+         <div class="profile-card">
+            <div class="avatar-wrap" aria-label="Ảnh đại diện Lê Nguyễn Minh Trung">
+               <img
+                  class="avatar-img"
+                  src="../avatar.jpg"
+                  alt="Lê Nguyễn Minh Trung"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+               />
+               <div class="avatar-fallback" aria-hidden="true" style="display: none;">MT</div>
+            </div>
+
+            <div class="profile-info">
+               <span class="course-pill">Phát triển ứng dụng Thương mại điện tử · UEH</span>
+               <h1>Lê Nguyễn Minh Trung</h1>
+               <p class="profile-subtitle">Portfolio thực hành <strong>JavaScript Labs</strong> (Lab 08 · Lab 09 · Lab 10)</p>
+
+               <dl class="meta-grid">
+                  <div class="meta-item">
+                     <dt>Mã số sinh viên (MSSV)</dt>
+                     <dd>87242020358</dd>
+                  </div>
+                  <div class="meta-item">
+                     <dt>Lớp học phần</dt>
+                     <dd>26C3INF50902701</dd>
+                  </div>
+                  <div class="meta-item">
+                     <dt>Đơn vị đào tạo</dt>
+                     <dd>ĐH Kinh tế TP.HCM (UEH)</dd>
+                  </div>
+               </dl>
+
+               <div class="profile-actions">
+                  <a class="btn btn-accent" href="Lab08/index.html">Lab 08: Foundations</a>
+                  <a class="btn btn-accent" href="Lab09/index.html">Lab 09: DOM &amp; Events</a>
+                  <a class="btn btn-accent" href="Lab10/index.html">Lab 10: jQuery</a>
+                  <a class="btn btn-primary" href="https://github.com/gnurt169-max/" target="_blank" rel="noopener noreferrer">
+                     <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                     </svg>
+                     GitHub cá nhân
+                  </a>
+                  <a class="btn btn-outline" href="https://github.com/gnurt169-max/PTUDTMDT_TrungLNM" target="_blank" rel="noopener noreferrer">
+                     Repository
+                  </a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+
+   <main class="container main-content">
+      <!-- 2. Giới thiệu -->
+      <section id="intro" class="section-block">
+         <div class="section-header">
+            <span class="section-tag">01 · Tổng quan</span>
+            <h2>Giới thiệu chuỗi bài thực hành JavaScript Labs</h2>
+         </div>
+         <div class="intro-card">
+            <p>
+               Chuỗi bài thực hành <strong>JavaScript Labs (Lab 08, Lab 09 và Lab 10)</strong> được xây dựng bám sát giáo trình <em>Fundamentals of Web Development</em> nhằm hình thành tư duy lập trình phía máy khách (client-side) một cách bài bản: từ nền tảng ngôn ngữ JavaScript (Lab 08), điều khiển cây DOM và xử lý sự kiện người dùng (Lab 09), đến khai thác thư viện jQuery và tương tác bất đồng bộ (Lab 10). Trong hệ sinh thái website Thương mại điện tử hiện đại, JavaScript giữ vai trò cầu nối biến các trang HTML/CSS tĩnh thành ứng dụng sống động — nơi khách hàng có thể lọc sản phẩm tức thì, kiểm tra giỏ hàng theo thời gian thực, xác thực thông tin thanh toán an toàn và tận hưởng trải nghiệm mua sắm mượt mà trên mọi thiết bị.
+            </p>
+         </div>
+      </section>
+
+      <!-- 3. Điều hướng 3 bài Lab -->
+      <section id="labs" class="section-block">
+         <div class="section-header">
+            <span class="section-tag">02 · Lộ trình thực hành</span>
+            <h2>Danh mục 3 bài Lab (Lab 08 · Lab 09 · Lab 10)</h2>
+         </div>
+
+         <div class="labs-grid">
+            <!-- Lab 08 -->
+            <article class="lab-card lab-card-done">
+               <div class="lab-card-top">
+                  <span class="lab-badge">Lab 08</span>
+                  <span class="status-pill status-pill-done">Hoàn thành</span>
+               </div>
+               <h3>JavaScript 1: Language Foundations</h3>
+               <p class="lab-desc">
+                  Hoàn thiện toàn bộ Exercise 8.1 – 8.11 về nền tảng ngôn ngữ JavaScript: nhúng script, kiểm tra Console, kiểu chuỗi/ngày/toán học, mảng và bảng lịch, hàm và phạm vi biến, hàm ẩn danh tính thuế, hàm tạo đối tượng và duyệt danh sách quốc gia.
+               </p>
+               <ul class="lab-highlights">
+                  <li>Đầy đủ Exercise 8.1 – 8.11</li>
+                  <li>Hiển thị trực quan lịch, đơn hàng &amp; thẻ quốc gia</li>
+               </ul>
+               <a class="btn btn-secondary lab-btn" href="Lab08/index.html">Mở danh mục Lab 08 &rarr;</a>
+            </article>
+
+            <!-- Lab 09 -->
+            <article class="lab-card lab-card-done">
+               <div class="lab-card-top">
+                  <span class="lab-badge">Lab 09</span>
+                  <span class="status-pill status-pill-done">Hoàn thành</span>
+               </div>
+               <h3>JavaScript 2: DOM and Events</h3>
+               <p class="lab-desc">
+                  Hoàn thiện toàn bộ Exercise 9.1 – 9.8 về lập trình DOM và sự kiện: truy xuất phần tử, duyệt quan hệ cây DOM, thêm và xóa nút động, bắt sự kiện chuột/tải trang, tô sáng ô nhập liệu và kiểm tra dữ liệu biểu mẫu đăng ký.
+               </p>
+               <ul class="lab-highlights">
+                  <li>Đầy đủ Exercise 9.1 – 9.8</li>
+                  <li>Thao tác DOM, sự kiện tương tác &amp; Form Validation</li>
+               </ul>
+               <a class="btn btn-secondary lab-btn" href="Lab09/index.html">Mở danh mục Lab 09 &rarr;</a>
+            </article>
+
+            <!-- Lab 10 -->
+            <article class="lab-card lab-card-done">
+               <div class="lab-card-top">
+                  <span class="lab-badge">Lab 10</span>
+                  <span class="status-pill status-pill-done">Hoàn thành</span>
+               </div>
+               <h3>JavaScript 3: jQuery &amp; Interactive UI</h3>
+               <p class="lab-desc">
+                  Hoàn thiện toàn bộ Exercise 10.1 – 10.10 với thư viện jQuery: bộ chọn cơ bản và nâng cao, xâu chuỗi sự kiện, chèn phần tử động, hiệu ứng ẩn/hiện và hoạt ảnh phức hợp, xem trước ảnh theo con trỏ chuột và tải dữ liệu bất đồng bộ AJAX.
+               </p>
+               <ul class="lab-highlights">
+                  <li>Đầy đủ Exercise 10.1 – 10.10</li>
+                  <li>Tương thích HTTPS GitHub Pages &amp; AJAX JSON</li>
+               </ul>
+               <a class="btn btn-secondary lab-btn" href="Lab10/index.html">Mở danh mục Lab 10 &rarr;</a>
+            </article>
+         </div>
+      </section>
+
+      <!-- 4. Kiến thức & Kỹ năng đã học -->
+      <section id="skills" class="section-block">
+         <div class="section-header section-header-row">
+            <div>
+               <span class="section-tag">03 · Kiến thức &amp; Kỹ năng</span>
+               <h2>Năng lực tích lũy theo từng bài Lab</h2>
+            </div>
+            <div class="filter-group" role="group" aria-label="Lọc kỹ năng theo bài Lab">
+               <button type="button" class="filter-btn is-active" data-filter="all">Tất cả</button>
+               <button type="button" class="filter-btn" data-filter="lab08">Lab 08</button>
+               <button type="button" class="filter-btn" data-filter="lab09">Lab 09</button>
+               <button type="button" class="filter-btn" data-filter="lab10">Lab 10</button>
+            </div>
+         </div>
+
+         <div class="skills-grid">
+            <article class="skill-card" data-lab="lab08">
+               <span class="skill-index">Lab 08 · Nền tảng ngôn ngữ</span>
+               <h3>Biến, Kiểu dữ liệu, So sánh &amp; Gỡ lỗi</h3>
+               <p>Biết cách nhúng mã JavaScript gọn gàng theo chuẩn tách file ngoài, dùng thẻ <code>&lt;noscript&gt;</code> cho tình huống trình duyệt tắt script, khai thác <code>console.log/warn/error</code> để khoanh vùng lỗi nhanh, đồng thời phân biệt rõ chuỗi nguyên thủy với đối tượng <code>String</code> qua toán tử <code>==</code> và <code>===</code>.</p>
+            </article>
+
+            <article class="skill-card" data-lab="lab08">
+               <span class="skill-index">Lab 08 · Cấu trúc dữ liệu &amp; Hàm</span>
+               <h3>Mảng, Vòng lặp, Callback &amp; Đối tượng</h3>
+               <p>Làm chủ việc thao tác mảng (<code>push</code>, <code>unshift</code>), sinh giao diện lặp như bảng lịch 30 ngày, tách logic thành hàm có phạm vi biến rõ ràng, truyền hàm ẩn danh tính thuế linh hoạt, khởi tạo thực thể bằng Constructor Function và duyệt thuộc tính động bằng vòng lặp <code>for...in</code>.</p>
+            </article>
+
+            <article class="skill-card" data-lab="lab09">
+               <span class="skill-index">Lab 09 · DOM &amp; Sự kiện</span>
+               <h3>Điều khiển cây DOM &amp; Xử lý tương tác</h3>
+               <p>Định hướng thành thạo truy vấn phần tử giao diện qua <code>querySelector</code>, cập nhật nội dung và thuộc tính CSS ngay khi người dùng nhấp chuột hoặc nhập liệu, ngăn chặn hành vi gửi biểu mẫu khi dữ liệu chưa hợp lệ và tối ưu cơ chế ủy quyền sự kiện (Event Delegation).</p>
+            </article>
+
+            <article class="skill-card" data-lab="lab10">
+               <span class="skill-index">Lab 10 · jQuery &amp; AJAX</span>
+               <h3>Viết mã tinh gọn &amp; Giao diện bất đồng bộ</h3>
+               <p>Định hướng ứng dụng cú pháp xâu chuỗi (chaining) của jQuery để rút ngắn thao tác DOM phức tạp, tạo hiệu ứng ẩn/hiện và chuyển cảnh mềm mại, đồng thời kết nối dữ liệu JSON qua AJAX giúp cập nhật sản phẩm hoặc giỏ hàng tức thì mà không làm gián đoạn trải nghiệm.</p>
+            </article>
+         </div>
+      </section>
+
+      <!-- 5. Tự đánh giá & Liên hệ TMĐT (131 từ) -->
+      <section id="reflection" class="section-block">
+         <div class="section-header">
+            <span class="section-tag">04 · Tự đánh giá &amp; Ứng dụng thực tiễn</span>
+            <h2>Đúc rút kinh nghiệm &amp; Liên hệ Thương mại điện tử</h2>
+         </div>
+         <div class="reflection-card">
+            <p>
+               Hoàn thành lộ trình JavaScript bắt đầu từ Lab 08 giúp tôi nắm vững nền tảng ngôn ngữ cốt lõi gồm kiểu dữ liệu, mảng, vòng lặp, phạm vi biến, hàm ẩn danh và Constructor Function. Quá trình tự gỡ lỗi cú pháp, kiểm tra Console và xử lý so sánh chặt giúp tôi rèn tư duy lập trình cẩn trọng trước khi tiến sang thao tác DOM (Lab 09) và jQuery (Lab 10). Những kiến thức này liên hệ trực tiếp đến website Thương mại điện tử như validate form đăng ký và thanh toán tức thì, xây dựng giỏ hàng động tự tính tổng tiền và thuế, cập nhật giá theo biến thể sản phẩm cũng như tạo hiệu ứng UI/UX mượt mà để tăng tỷ lệ chuyển đổi.
+            </p>
+         </div>
+      </section>
+   </main>
+
+   <button type="button" id="back-to-top" class="back-to-top" aria-label="Cuộn lên đầu trang">&uarr;</button>
+
+   <footer class="site-footer">
+      <div class="container footer-inner">
+         <p>&copy; 2026 <strong>Lê Nguyễn Minh Trung</strong> · JavaScript Labs (Lab 08 – 10) · UEH</p>
+         <div class="footer-links">
+            <a href="#profile">Lên đầu trang</a>
+            <a href="Lab08/index.html">Lab 08</a>
+            <a href="Lab09/index.html">Lab 09</a>
+            <a href="Lab10/index.html">Lab 10</a>
+            <a href="https://github.com/gnurt169-max/PTUDTMDT_TrungLNM" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+         </div>
+      </div>
+   </footer>
+
+   <script src="js/main.js"></script>
+</body>
+</html>

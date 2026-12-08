@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Exercise 8.1: Kiểm tra trạng thái JavaScript</title>
+   <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+   <nav class="top-nav" aria-label="Điều hướng Lab 08">
+      <div class="container nav-inner">
+         <a class="brand" href="../index.html">
+            <span class="brand-badge">JS</span>
+            <span>JavaScript Labs</span>
+         </a>
+         <ul class="nav-links">
+            <li><a class="nav-cta" href="index.html">&larr; Quay lại danh mục Lab 08</a></li>
+         </ul>
+      </div>
+   </nav>
+
+   <header class="sub-hero">
+      <div class="container">
+         <span class="course-pill">Lab 08 · Exercise 8.1</span>
+         <h1>Kiểm tra trạng thái Bật / Tắt JavaScript</h1>
+         <p>Trang minh chứng hỗ trợ kiểm thử nhanh trạng thái thực thi JavaScript và cơ chế dự phòng bằng thẻ <code>&lt;noscript&gt;</code>.</p>
+      </div>
+   </header>
+
+   <main class="container main-content">
+      <section class="section-block">
+         <div id="js-status-box" class="status-card status-off" style="display: none;">
+            <h2>Trạng thái trình duyệt</h2>
+            <p id="js-status-text"></p>
+            <p id="js-meta-text" class="muted-text"></p>
+         </div>
+
+         <script>
+            (function () {
+               var box = document.getElementById("js-status-box");
+               var text = document.getElementById("js-status-text");
+               var meta = document.getElementById("js-meta-text");
+               box.style.display = "block";
+               box.className = "status-card status-on";
+               text.innerHTML = "<strong>JavaScript đang BẬT (Enabled)</strong> — Trình duyệt đang thực thi mã JavaScript bình thường.";
+               meta.textContent = "Thời điểm kiểm tra: " + new Date().toLocaleString("vi-VN") + " | Trình duyệt: " + navigator.userAgent;
+            })();
+         </script>
+
+         <noscript>
+            <div class="status-card status-off">
+               <h2>JavaScript đang TẮT (Disabled)</h2>
+               <p><strong>This text is only shown if JavaScript is turned off.</strong></p>
+               <p>Nội dung này được hiển thị bởi thẻ <code>&lt;noscript&gt;</code> khi trình duyệt vô hiệu hóa JavaScript.</p>
+            </div>
+         </noscript>
+      </section>
+
+      <section class="section-block">
+         <div class="intro-card">
+            <h3>Hướng dẫn nhanh bật/tắt JavaScript trên Chrome để chụp ảnh minh chứng</h3>
+            <ol class="guide-list">
+               <li>Mở Chrome DevTools bằng phím <code>F12</code> (Windows) hoặc <code>Cmd + Option + I</code> (macOS).</li>
+               <li>Mở Command Menu bằng phím <code>Ctrl + Shift + P</code> (Windows) hoặc <code>Cmd + Shift + P</code> (macOS).</li>
+               <li>Gõ <code>Disable JavaScript</code> và nhấn <strong>Enter</strong>, sau đó tải lại trang (<code>F5</code> / <code>Cmd + R</code>) để thấy thông báo từ thẻ <code>&lt;noscript&gt;</code>.</li>
+               <li>Lặp lại bước 2 và chọn <code>Enable JavaScript</code> rồi tải lại trang để khôi phục trạng thái bình thường.</li>
+            </ol>
+         </div>
+      </section>
+   </main>
+
+   <footer class="site-footer">
+      <div class="container footer-inner">
+         <p>&copy; 2026 <strong>Lê Nguyễn Minh Trung</strong> · Lab 08: JavaScript 1</p>
+         <div class="footer-links">
+            <a href="index.html">Danh mục Lab 08</a>
+            <a href="../index.html">Trang chủ Portfolio</a>
+         </div>
+      </div>
+   </footer>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <meta name="description" content="Danh mục bài tập Lab 09: JavaScript 2 - DOM and Events (Exercise 9.1 – 9.8) của Lê Nguyễn Minh Trung." />
+   <title>Lab 09: JavaScript 2 - DOM và Sự kiện | JavaScript Labs</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com" />
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+   <nav class="top-nav" aria-label="Điều hướng Lab 09">
+      <div class="container nav-inner">
+         <a class="brand" href="../index.html">
+            <span class="brand-badge">JS</span>
+            <span>JavaScript Labs</span>
+         </a>
+         <ul class="nav-links">
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li><a href="../Lab08/index.html">Lab 08</a></li>
+            <li><a href="index.html" class="active-link">Lab 09</a></li>
+            <li><a href="../Lab10/index.html">Lab 10</a></li>
+         </ul>
+      </div>
+   </nav>
+
+   <header class="sub-hero">
+      <div class="container">
+         <span class="course-pill">Lab 09 · Chương 9: DOM và Xử lý sự kiện</span>
+         <h1>Lab 09: JavaScript 2 &mdash; DOM and Events</h1>
+         <p>Tổng hợp các bài thực hành truy xuất và cập nhật cấu trúc trang qua cây DOM, lắng nghe tương tác người dùng và kiểm tra tính hợp lệ của biểu mẫu từ Exercise 9.1 đến Exercise 9.8.</p>
+      </div>
+   </header>
+
+   <main class="container main-content">
+      <section class="section-block">
+         <div class="section-header section-header-row">
+            <div>
+               <span class="section-tag">Danh sách bài tập hoàn thiện</span>
+               <h2>Exercise 9.1 &ndash; Exercise 9.8</h2>
+            </div>
+            <a class="btn btn-secondary" href="../index.html">&larr; Về trang chủ Portfolio</a>
+         </div>
+
+         <div class="lab-list-card">
+            <ol class="lab-full-list">
+               <li>
+                  <a href="lab09-walkthrough01.html">
+                     <span class="ex-code">9.1</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.1: Truy xuất phần tử DOM cơ bản</strong>
+                        <small>Minh họa các phương thức chọn phần tử theo ID, tên thẻ, tên lớp và bộ chọn CSS; tự động đổi tiêu đề trang, ẩn ô văn bản và tô nền xanh cho khu vực thống kê.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+               <li>
+                  <a href="lab09-walkthrough02.html">
+                     <span class="ex-code">9.2</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.2: Duyệt quan hệ cha – con trong cây DOM</strong>
+                        <small>Duyệt toàn bộ nút con của khu vực bài viết, phân biệt nút phần tử HTML với nút khoảng trắng dựa vào <code>nodeType</code> và tô màu nền riêng cho các cột nội dung.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+               <li>
+                  <a href="lab09-walkthrough03.html">
+                     <span class="ex-code">9.3</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.3: Thêm mới và Xóa phần tử động trong DOM</strong>
+                        <small>Tạo một đoạn văn bản mới hoàn toàn bằng JavaScript rồi chèn vào đầu trang, đồng thời tự động loại bỏ một mục biểu tượng khỏi danh sách hiện có.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+               <li>
+                  <a href="lab09-walkthrough04.html">
+                     <span class="ex-code">9.4</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.4: Xử lý sự kiện chuột và Chuyển cảnh ẩn/hiện</strong>
+                        <small>Gắn nút bấm ẩn/hiện đoạn văn bản mượt mà kết hợp hiệu ứng chuyển cảnh CSS3 và độ trễ <code>setTimeout</code>, đồng thời chuyển ảnh sang tông đen trắng khi rê chuột qua.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+               <li>
+                  <a href="lab09-walkthrough05.html">
+                     <span class="ex-code">9.5–9.6</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.5 &amp; 9.6: Sự kiện tải trang (Load) và Gỡ lỗi sự kiện</strong>
+                        <small>Đảm bảo kịch bản chỉ gắn sự kiện sau khi toàn bộ DOM tải xong bằng sự kiện <code>load</code>; khi rê chuột lên từng khung hộp, hiển thị chính xác mã định danh phần tử được kích hoạt.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+               <li>
+                  <a href="lab09-walkthrough07.html">
+                     <span class="ex-code">9.7</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.7: Tương tác tiêu điểm trên biểu mẫu (Focus &amp; Blur)</strong>
+                        <small>Tự động tô sáng nền vàng nhạt cho ô nhập liệu khi người dùng nhấp chọn hoặc nhấn phím Tab tới, và khôi phục nền trắng khi rời khỏi ô đó nhằm cải thiện khả năng nhập liệu.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+               <li>
+                  <a href="lab09-walkthrough08.html">
+                     <span class="ex-code">9.8</span>
+                     <span class="ex-info">
+                        <strong>Exercise 9.8: Kiểm tra hợp lệ dữ liệu biểu mẫu (Form Validation)</strong>
+                        <small>Kiểm tra tất cả các ô nhập liệu bắt buộc khi người dùng nhấn Đăng ký; nếu còn trường bị bỏ trống sẽ chặn gửi biểu mẫu và hiển thị thông báo liệt kê các ô thiếu ngay bên dưới.</small>
+                     </span>
+                     <span class="ex-arrow">Mở bài &rarr;</span>
+                  </a>
+               </li>
+            </ol>
+         </div>
+      </section>
+   </main>
+
+   <footer class="site-footer">
+      <div class="container footer-inner">
+         <p>&copy; 2026 <strong>Lê Nguyễn Minh Trung</strong> · Lab 09: DOM and Events</p>
+         <div class="footer-links">
+            <a href="../Lab08/index.html">&larr; Lab 08</a>
+            <a href="../index.html">Trang chủ Portfolio</a>
+            <a href="../Lab10/index.html">Lab 10 &rarr;</a>
+         </div>
+      </div>
+   </footer>
+</body>
+</html>
