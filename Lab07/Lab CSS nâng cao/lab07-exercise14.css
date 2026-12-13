@@ -3,5 +3,9 @@ figure {
     padding: 1em;
     background: #FFCC80;
     width: 200px;
+    transform: rotate(15deg);
+}
 
+figure img {
+    transform: rotate(45deg) scale(0.5);
 }
