@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tạo responsive</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,
+
+initial-scale=1.0">
+    <style>
+        .left,
+        .right {
+            height: 400px;
+        }
+
+        .left {
+            background: blue;
+            float: left;
+            width: 70%;
+        }
+
+        .right {
+            background: red;
+            float: right;
+            width: 30%;
+        }
+
+        @media only screen and (max-width: 768px) {
+
+            .left,
+            .right {
+                width: 100%
+            }
+        }
+
+        // Trình duyệt nhỏ có width là lớn hơn 768px
+        @media only screen and (min-width: 769px) {
+
+            .left,
+            .right {
+                width: 300px
+            }
+        }
+
+        /* 1. Nếu chiều rộng của trình duyệt từ 320px
+đến 480px thì ẩn class Right
+2. Nếu ở chế độ máy in thì ẩn class Left */
+        @media only screen and (max-width: 480) and ((min-width: 320)) {
+            .right {
+                display: none;
+            }
+        }
+
+        @media only print {
+            .left {
+                display: none;
+            }
+
+            .right {
+                width: 100%
+            }
+        }
+
+        picture {
+            display: block;
+            margin-top: 16px;
+        }
+
+        picture img {
+            width: 300px;
+            height: auto;
+            display: block;
+            background: #005f6b;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left"> LEFT </div>
+        <div class="right"> RIGHT </div>
+    </div>
+
+    <!-- lon hon 960 hien thi logo thu 1, 480: logo thu 2, con lai: logo thu 3 -->
+    <picture>
+        <source media="(min-width: 960px)" srcset="https://ueh.edu.vn/images/logo-header.png">
+        <source media="(min-width: 480px)"
+            srcset="https://ctd.ueh.edu.vn/wp-content/uploads/2023/07/cropped-TV_trang_CTD.png">
+        <img width="300" alt="Logo UEH" src="https://ueh.edu.vn/schools/college/images/logo/bit-header-logo.png">
+    </picture>
+</body>
+
+</html>
