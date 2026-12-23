@@ -19,6 +19,7 @@ appsettings.Development.json
 *.db-shm
 *.db-wal
 
-## Logs
+## Logs & runtime keys
 logs/
 *.log
+App_Data/

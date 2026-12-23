@@ -14,6 +14,7 @@ public class EmailServiceNew
         using var client = new SmtpClient("smtp.gmail.com")
         {
             Port = 587,
+            UseDefaultCredentials = false,
             Credentials = new NetworkCredential(_gmailsend, _gmailpassword),
             EnableSsl = true
         };
@@ -40,7 +41,7 @@ public class EmailServiceNew
         }
         catch (Exception ex)
         {
-            Console.WriteLine(ex.Message);
+            Console.WriteLine($"Email error: {ex.Message}");
             return false;
         }
     }

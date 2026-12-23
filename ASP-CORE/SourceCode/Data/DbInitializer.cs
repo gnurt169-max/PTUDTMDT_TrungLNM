@@ -111,6 +111,14 @@ public static class DbInitializer
                 context.Movies.Add(movie);
             }
         }
+
+        // Xác nhận các tài khoản đã đăng ký trước đó nhưng chưa được confirm để đăng nhập & quên mật khẩu được ngay
+        var unconfirmedUsers = await context.Users.Where(u => !u.EmailConfirmed).ToListAsync();
+        foreach (var user in unconfirmedUsers)
+        {
+            user.EmailConfirmed = true;
+        }
+
         await context.SaveChangesAsync();
     }
 }
