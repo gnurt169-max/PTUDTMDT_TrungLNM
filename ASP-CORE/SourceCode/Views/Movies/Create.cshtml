@@ -1,0 +1,109 @@
+@model _87242020358_LeNguyenMinhTrung.Models.Movie
+
+@{
+    ViewData["Title"] = "Thêm sản phẩm mới";
+}
+
+<nav aria-label="breadcrumb" class="mb-3">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-action="Index" class="text-decoration-none">Cửa hàng</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Thêm sản phẩm mới</li>
+    </ol>
+</nav>
+
+<div class="surface-card p-3 p-md-4">
+    <h1 class="h4 fw-bold mb-1"><i class="bi bi-plus-circle text-primary me-2"></i>Thêm sản phẩm phim mới</h1>
+    <p class="text-muted small mb-4">Điền đầy đủ thông tin sản phẩm và tải lên hình ảnh poster phù hợp.</p>
+
+    <form asp-action="Create" enctype="multipart/form-data">
+        <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2 small"></div>
+
+        <div class="row g-4">
+            <div class="col-12 col-lg-8">
+                <div class="mb-3">
+                    <label asp-for="Title" class="form-label fw-semibold"></label>
+                    <input asp-for="Title" class="form-control" placeholder="Ví dụ: Hành Tinh Bão Cát: Hồi Kết" />
+                    <span asp-validation-for="Title" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Summary" class="form-label fw-semibold"></label>
+                    <textarea asp-for="Summary" class="form-control" rows="3" placeholder="Mô tả nội dung, phiên bản đĩa, phụ đề..."></textarea>
+                    <span asp-validation-for="Summary" class="text-danger small"></span>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-12 col-sm-6">
+                        <label asp-for="GenreID" class="form-label fw-semibold">Chọn thể loại</label>
+                        <select asp-for="GenreID" id="GenreIDSelect" class="form-select" asp-items="ViewBag.GenreID"></select>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <label asp-for="Genre" class="form-label fw-semibold">Mã thể loại (ID)</label>
+                        <input asp-for="Genre" id="GenreCodeInput" class="form-control" placeholder="Tự đồng bộ theo thể loại đã chọn" />
+                        <span asp-validation-for="Genre" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="row g-3 mt-1">
+                    <div class="col-12 col-sm-4">
+                        <label asp-for="ReleaseDate" class="form-label fw-semibold"></label>
+                        <input asp-for="ReleaseDate" type="date" class="form-control" />
+                        <div class="form-text">Chọn ngày lớn hơn hôm nay.</div>
+                        <span asp-validation-for="ReleaseDate" class="text-danger small"></span>
+                    </div>
+                    <div class="col-12 col-sm-4">
+                        <label asp-for="Price" class="form-label fw-semibold">Giá bán (VNĐ)</label>
+                        <input asp-for="Price" class="form-control" placeholder="129000" />
+                        <div class="form-text">Tối thiểu 5.000 đ.</div>
+                        <span asp-validation-for="Price" class="text-danger small"></span>
+                    </div>
+                    <div class="col-12 col-sm-4">
+                        <label asp-for="Rated" class="form-label fw-semibold">Xếp hạng (1–5)</label>
+                        <input asp-for="Rated" class="form-control" step="0.1" placeholder="4.8" />
+                        <span asp-validation-for="Rated" class="text-danger small"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <label asp-for="PictureUpload" class="form-label fw-semibold">Poster sản phẩm</label>
+                <div class="border rounded-3 p-3 text-center bg-light">
+                    <img id="posterPreview" src="/images/no-image.jpg" alt="Xem trước poster"
+                         class="img-fluid rounded-2 mb-3 shadow-sm" style="max-height: 260px; object-fit: cover;" />
+                    <input asp-for="PictureUpload" id="pictureInput" type="file" accept=".jpg,.jpeg,.png,.gif,.webp" class="form-control form-control-sm" />
+                    <div class="form-text mt-2">Định dạng JPG, PNG, WEBP. Bỏ trống sẽ dùng ảnh mặc định.</div>
+                    <span asp-validation-for="PictureUpload" class="text-danger small"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2 mt-4 pt-3 border-top">
+            <button type="submit" class="btn btn-primary rounded-pill px-4">
+                <i class="bi bi-check-lg me-1"></i>Lưu sản phẩm
+            </button>
+            <a asp-action="Index" class="btn btn-outline-secondary rounded-pill px-4">Hủy bỏ</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        (function () {
+            const select = document.getElementById('GenreIDSelect');
+            const input = document.getElementById('GenreCodeInput');
+            if (select && input) {
+                if (!input.value) input.value = select.value;
+                select.addEventListener('change', () => { input.value = select.value; });
+            }
+            const fileInput = document.getElementById('pictureInput');
+            const preview = document.getElementById('posterPreview');
+            if (fileInput && preview) {
+                fileInput.addEventListener('change', (e) => {
+                    const file = e.target.files[0];
+                    if (file) preview.src = URL.createObjectURL(file);
+                });
+            }
+        })();
+    </script>
+}

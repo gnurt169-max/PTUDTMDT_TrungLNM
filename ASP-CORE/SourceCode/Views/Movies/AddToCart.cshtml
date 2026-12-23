@@ -1,0 +1,92 @@
+@model _87242020358_LeNguyenMinhTrung.Models.HoaDon
+
+@{
+    ViewBag.Title = "Giỏ hàng";
+    ViewData["Title"] = "Giỏ hàng của bạn";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h4 fw-bold mb-0"><i class="bi bi-cart3 text-primary me-2"></i>Giỏ hàng của bạn</h1>
+    <a class="btn btn-outline-secondary btn-sm rounded-pill px-3" asp-action="Index">
+        <i class="bi bi-arrow-left me-1"></i>Tiếp tục mua sắm
+    </a>
+</div>
+
+@if (Model == null || !Model.ChiTietHoaDons.Any())
+{
+    <div class="surface-card p-5 text-center">
+        <i class="bi bi-cart-x display-4 text-muted"></i>
+        <h2 class="h5 fw-semibold mt-3">Giỏ hàng đang trống</h2>
+        <p class="text-muted mb-4">Hãy chọn thêm các tựa phim yêu thích để trải nghiệm mua sắm nhé.</p>
+        <a class="btn btn-primary rounded-pill px-4" asp-action="Index">Khám phá cửa hàng</a>
+    </div>
+}
+else
+{
+    <div class="surface-card p-3 p-md-4">
+        <div class="table-responsive">
+            <table id="cartTable" class="table align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th class="text-center">Số lượng</th>
+                        <th class="text-end">Đơn giá</th>
+                        <th class="text-end">Thành tiền</th>
+                        <th class="text-end">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.ChiTietHoaDons)
+                    {
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="@(string.IsNullOrEmpty(item.MovieObj?.PicturePath) ? "/images/no-image.jpg" : item.MovieObj.PicturePath)"
+                                         alt="@item.MovieObj?.Title" class="cart-thumb d-none d-sm-block" />
+                                    <div>
+                                        <div class="fw-semibold">@item.MovieObj?.Title</div>
+                                        @if (item.MovieObj?.GenreObj != null)
+                                        {
+                                            <small class="text-muted">@item.MovieObj.GenreObj.Name</small>
+                                        }
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <div class="btn-group btn-group-sm" role="group" aria-label="Cập nhật số lượng">
+                                    <a class="btn btn-outline-secondary" asp-action="DecreaseQuantity" asp-route-maMovies="@item.MaMovie" title="Giảm số lượng">−</a>
+                                    <span class="btn btn-light disabled text-dark fw-semibold px-3">@item.SoLuong</span>
+                                    <a class="btn btn-outline-secondary" asp-action="AddToCart" asp-route-id="@item.MaMovie" title="Tăng số lượng">+</a>
+                                </div>
+                            </td>
+                            <td class="text-end text-nowrap">@item.MovieObj.Price.ToString("N0") đ</td>
+                            <td class="text-end fw-semibold text-nowrap">@((item.SoLuong * item.MovieObj.Price).ToString("N0")) đ</td>
+                            <td class="text-end">
+                                <a class="btn btn-sm btn-outline-danger rounded-pill px-3"
+                                   asp-action="RemoveFromCart" asp-route-maMovies="@item.MaMovie">
+                                    <i class="bi bi-trash"></i> <span class="d-none d-md-inline">Xóa</span>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot class="table-light">
+                    <tr>
+                        <td colspan="3" class="text-end fw-bold fs-5">Tổng cộng:</td>
+                        <td class="text-end fw-bold fs-5 text-danger text-nowrap">@Model.TongTien.ToString("N0") đ</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 mt-4 pt-3 border-top">
+            <a class="btn btn-outline-secondary rounded-pill px-4 w-100 w-sm-auto" asp-action="Index">
+                <i class="bi bi-arrow-left me-1"></i>Tiếp tục mua sắm
+            </a>
+            <a class="btn btn-primary btn-lg rounded-pill px-5 w-100 w-sm-auto" asp-action="Checkout">
+                <i class="bi bi-bag-check me-2"></i>Tiến hành thanh toán
+            </a>
+        </div>
+    </div>
+}

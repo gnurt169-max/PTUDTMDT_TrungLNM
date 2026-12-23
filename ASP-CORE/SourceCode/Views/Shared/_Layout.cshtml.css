@@ -1,0 +1,4 @@
+/* Scoped layout overrides kept minimal so site.css drives consistent responsive design */
+.navbar-brand {
+  white-space: nowrap;
+}

@@ -1,0 +1,19 @@
+@model _87242020358_LeNguyenMinhTrung.Models.HoaDon
+
+@{
+    var totalQty = Model.ChiTietHoaDons.Sum(x => x.SoLuong);
+}
+
+<div class="d-flex align-items-center gap-2 ms-lg-2 mt-2 mt-lg-0">
+    <a class="cart-pill" asp-controller="Movies" asp-action="Cart" title="Xem giỏ hàng">
+        <i class="bi bi-cart3 text-warning"></i>
+        <span>Giỏ hàng: <strong>@totalQty</strong> sp</span>
+        <span class="text-warning fw-semibold">@Model.TongTien.ToString("N0") đ</span>
+    </a>
+    @if (totalQty > 0)
+    {
+        <a class="btn btn-warning btn-sm fw-semibold rounded-pill px-3 text-dark" asp-controller="Movies" asp-action="Checkout">
+            Thanh toán
+        </a>
+    }
+</div>
